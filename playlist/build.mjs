@@ -43,7 +43,10 @@ export function buildList(curation, apiStreams, previous) {
         qualityRank(b.quality) - qualityRank(a.quality))
       .map((s) => ({ url: s.url, type: typeFor(s.url, c.types), ua: s.user_agent || null, ref: s.referrer || null }));
     // Zusatz-Adressen aus rules.mjs (nicht in iptv-org) immer dahinter
-    for (const url of c.static || []) found.push({ url, type: typeFor(url, c.types), ua: null, ref: null });
+    for (const s of c.static || []) {
+      const url = typeof s === 'string' ? s : s.url;
+      found.push({ url, type: typeFor(url, c.types), ua: null, ref: (typeof s === 'string' ? null : s.ref) || null });
+    }
 
     // Neue, noch nicht erlaubte Server melden (werden nicht übernommen)
     for (const s of byChannel.get(c.id) || []) {

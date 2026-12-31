@@ -86,7 +86,7 @@ for (const x of EXTRA_STREAMS) {
   const c = cand.get(x.id) || addCandidate(x.id, x.group || 'ku', { logo: x.logo || null });
   if (!known) c.custom = { name: x.name };
   if ((x.group || cand.get(x.id)?.groups.values().next().value) === 'ku') c.kurdish = true;
-  c.static = [...(c.static || []), ...x.urls];
+  c.static = [...(c.static || []), ...x.urls.map((url) => ({ url, ref: x.ref || null }))];
 }
 
 // Kanäle, die in der Türkisch-Liste wegen anderer Sprache fielen, aber woanders drin sind: nicht doppelt melden
@@ -102,7 +102,7 @@ for (const c of cand.values()) {
   if (meta?.is_nsfw) { c.drop = 'nicht jugendfrei'; continue; }
   if (DENY_CHANNELS[c.id]) { c.drop = DENY_CHANNELS[c.id]; continue; }
 
-  const extra = (c.static || []).map((url) => ({ channel: c.id, feed: null, url, quality: null, _static: true }));
+  const extra = (c.static || []).map((s) => ({ channel: c.id, feed: null, url: s.url, referrer: s.ref, quality: null, _static: true }));
   const all = [...(streamsByChannel.get(c.id) || []), ...extra];
   const main = mainFeed.get(c.id);
   c.denied = [];
@@ -205,7 +205,7 @@ const out = {
     feed: mainFeed.get(c.id) || null,
     logo: pickLogo(c),
     allowHosts: [...new Set(c.allowed.map((s) => hostOf(s.url)))],
-    ...(c.static ? { static: c.allowed.filter((s) => s._static).map((s) => s.url) } : {}),
+    ...(c.static ? { static: c.allowed.filter((s) => s._static).map((s) => (s.referrer ? { url: s.url, ref: s.referrer } : s.url)) } : {}),
     types: Object.fromEntries(c.allowed.filter((s) => s._probe?.type).map((s) => [s.url, s._probe.type])),
   })),
 };

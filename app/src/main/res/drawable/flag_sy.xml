@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Flagge für die Gruppenauswahl (Oma kann nicht lesen) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp" android:height="48dp" android:viewportWidth="30" android:viewportHeight="20">
+    <path android:fillColor="#007A3D" android:pathData="M0,0h30v6.667H0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M0,6.667h30v6.667H0z" />
+    <path android:fillColor="#000000" android:pathData="M0,13.333h30V20H0z" />
+    <path android:fillColor="#CE1126" android:pathData="M8.5,7.7L9.041,9.256L10.687,9.289L9.375,10.284L9.852,11.861L8.5,10.92L7.148,11.861L7.625,10.284L6.313,9.289L7.959,9.256ZM15,7.7L15.541,9.256L17.187,9.289L15.875,10.284L16.352,11.861L15,10.92L13.648,11.861L14.125,10.284L12.813,9.289L14.459,9.256ZM21.5,7.7L22.041,9.256L23.687,9.289L22.375,10.284L22.852,11.861L21.5,10.92L20.148,11.861L20.625,10.284L19.313,9.289L20.959,9.256Z" />
+</vector>

@@ -350,15 +350,28 @@ class MainActivity : Activity(), PlayerController.Listener {
                 setTextColor(getColorStateList(R.color.text_focus))
                 setBackgroundResource(R.drawable.bg_focus)
                 gravity = Gravity.CENTER_VERTICAL
-                setPadding(dp(20), 0, dp(12), 0)
+                setPadding(dp(14), 0, dp(10), 0)
                 isFocusable = true
                 isClickable = true
                 tag = g.id
+                // Flagge vor dem Namen: Oma kann nicht lesen
+                flagFor(g.id)?.let {
+                    setCompoundDrawablesRelativeWithIntrinsicBounds(it, 0, 0, 0)
+                    compoundDrawablePadding = dp(16)
+                }
                 setOnFocusChangeListener { _, has -> if (has && !openingList) showGroup(g.id, focusCurrent = false) }
                 setOnClickListener { channelList.requestFocus() }
             }
             groupColumn.addView(b, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(84)).apply { bottomMargin = dp(8) })
         }
+    }
+
+    private fun flagFor(groupId: String): Int? = when (groupId) {
+        "tr" -> R.drawable.flag_tr
+        "ku" -> R.drawable.flag_ku
+        "sy" -> R.drawable.flag_sy
+        "de" -> R.drawable.flag_de
+        else -> null
     }
 
     private fun showGroup(groupId: String, focusCurrent: Boolean) {

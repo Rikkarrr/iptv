@@ -654,25 +654,8 @@
       }
     },
     {
-      "id": "TRTSporYildiz.tr",
-      "num": 37,
-      "name": "TRT Spor Yildiz",
-      "groups": [
-        "tr"
-      ],
-      "enabled": true,
-      "feed": "SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/250px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png",
-      "allowHosts": [
-        "trt.daioncdn.net"
-      ],
-      "types": {
-        "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor": "hls"
-      }
-    },
-    {
       "id": "ASpor.tr",
-      "num": 38,
+      "num": 37,
       "name": "A Spor",
       "groups": [
         "tr"
@@ -688,25 +671,8 @@
       }
     },
     {
-      "id": "HTSporTV.tr",
-      "num": 39,
-      "name": "HTSpor TV",
-      "groups": [
-        "tr"
-      ],
-      "enabled": true,
-      "feed": "SD",
-      "logo": "https://www.htspor.com/images/manifest/social-share-logo.png",
-      "allowHosts": [
-        "ciner.daioncdn.net"
-      ],
-      "types": {
-        "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web": "hls"
-      }
-    },
-    {
       "id": "TJKTV.tr",
-      "num": 40,
+      "num": 38,
       "name": "TJK TV",
       "groups": [
         "tr"
@@ -717,11 +683,13 @@
       "allowHosts": [
         "tjktv-live.tjk.org"
       ],
-      "types": {}
+      "types": {
+        "https://tjktv-live.tjk.org/tjktv.m3u8": "hls"
+      }
     },
     {
       "id": "TBMMTV.tr",
-      "num": 41,
+      "num": 39,
       "name": "TBMM TV",
       "groups": [
         "tr"
@@ -738,7 +706,7 @@
     },
     {
       "id": "A2TV.tr",
-      "num": 42,
+      "num": 40,
       "name": "A2TV",
       "groups": [
         "tr"
@@ -755,7 +723,7 @@
     },
     {
       "id": "AksuTV.tr",
-      "num": 43,
+      "num": 41,
       "name": "Aksu TV",
       "groups": [
         "tr"
@@ -772,7 +740,7 @@
     },
     {
       "id": "AltasTV.tr",
-      "num": 44,
+      "num": 42,
       "name": "Altas TV",
       "groups": [
         "tr"
@@ -789,7 +757,7 @@
     },
     {
       "id": "AnadoluNetTV.tr",
-      "num": 45,
+      "num": 43,
       "name": "Anadolu Net TV",
       "groups": [
         "tr"
@@ -806,7 +774,7 @@
     },
     {
       "id": "ATVAlanya.tr",
-      "num": 46,
+      "num": 44,
       "name": "ATV Alanya",
       "groups": [
         "tr"
@@ -823,7 +791,7 @@
     },
     {
       "id": "BiKanal.tr",
-      "num": 47,
+      "num": 45,
       "name": "Bi Kanal",
       "groups": [
         "tr"
@@ -840,7 +808,7 @@
     },
     {
       "id": "CayTV.tr",
-      "num": 48,
+      "num": 46,
       "name": "Cay TV",
       "groups": [
         "tr"
@@ -857,7 +825,7 @@
     },
     {
       "id": "Cine1.tr",
-      "num": 49,
+      "num": 47,
       "name": "Cine 1",
       "groups": [
         "tr"
@@ -874,7 +842,7 @@
     },
     {
       "id": "Cine5TV.tr",
-      "num": 50,
+      "num": 48,
       "name": "Cine 5 TV",
       "groups": [
         "tr"
@@ -891,7 +859,7 @@
     },
     {
       "id": "ERTV.tr",
-      "num": 51,
+      "num": 49,
       "name": "ERTV",
       "groups": [
         "tr"
@@ -908,7 +876,7 @@
     },
     {
       "id": "ETVKayseri.tr",
-      "num": 52,
+      "num": 50,
       "name": "ETV Kayseri",
       "groups": [
         "tr"
@@ -925,7 +893,7 @@
     },
     {
       "id": "HunatTV.tr",
-      "num": 53,
+      "num": 51,
       "name": "Hunat TV",
       "groups": [
         "tr"
@@ -942,7 +910,7 @@
     },
     {
       "id": "Kanal12.tr",
-      "num": 54,
+      "num": 52,
       "name": "Kanal 12",
       "groups": [
         "tr"
@@ -959,7 +927,7 @@
     },
     {
       "id": "Kanal23.tr",
-      "num": 55,
+      "num": 53,
       "name": "Kanal 23",
       "groups": [
         "tr"
@@ -978,7 +946,7 @@
     },
     {
       "id": "KayTV.tr",
-      "num": 56,
+      "num": 54,
       "name": "Kay TV",
       "groups": [
         "tr"
@@ -995,7 +963,7 @@
     },
     {
       "id": "KayiTV.tr",
-      "num": 57,
+      "num": 55,
       "name": "Kayi TV",
       "groups": [
         "tr"
@@ -1012,7 +980,7 @@
     },
     {
       "id": "KocaeliTV.tr",
-      "num": 58,
+      "num": 56,
       "name": "Kocaeli TV",
       "groups": [
         "tr"
@@ -1029,7 +997,7 @@
     },
     {
       "id": "KonyaOlayTV.tr",
-      "num": 59,
+      "num": 57,
       "name": "Konya Olay TV",
       "groups": [
         "tr"
@@ -1046,7 +1014,7 @@
     },
     {
       "id": "MeltemTV.tr",
-      "num": 60,
+      "num": 58,
       "name": "Meltem TV",
       "groups": [
         "tr"
@@ -1063,7 +1031,7 @@
     },
     {
       "id": "MTurkTV.tr",
-      "num": 61,
+      "num": 59,
       "name": "MTurk TV",
       "groups": [
         "tr"
@@ -1080,7 +1048,7 @@
     },
     {
       "id": "On4TV.tr",
-      "num": 62,
+      "num": 60,
       "name": "On4 TV",
       "groups": [
         "tr"
@@ -1097,7 +1065,7 @@
     },
     {
       "id": "PatiTV.tr",
-      "num": 63,
+      "num": 61,
       "name": "Pati TV",
       "groups": [
         "tr"
@@ -1114,7 +1082,7 @@
     },
     {
       "id": "Tivi6.tr",
-      "num": 64,
+      "num": 62,
       "name": "Tivi 6",
       "groups": [
         "tr"
@@ -1131,7 +1099,7 @@
     },
     {
       "id": "Van65TV.tr",
-      "num": 65,
+      "num": 63,
       "name": "Van 65 TV",
       "groups": [
         "tr"
@@ -1148,7 +1116,7 @@
     },
     {
       "id": "YOLTV.de",
-      "num": 66,
+      "num": 64,
       "name": "YOL TV",
       "groups": [
         "tr"
@@ -1165,7 +1133,7 @@
     },
     {
       "id": "EdessaTV.tr",
-      "num": 67,
+      "num": 65,
       "name": "Edessa TV",
       "groups": [
         "tr"
@@ -1182,7 +1150,7 @@
     },
     {
       "id": "PersianaTurkiye.fr",
-      "num": 68,
+      "num": 66,
       "name": "Persiana Turkiye",
       "groups": [
         "tr"
@@ -1199,7 +1167,7 @@
     },
     {
       "id": "APara.tr",
-      "num": 69,
+      "num": 67,
       "name": "A Para",
       "groups": [
         "tr"
@@ -1216,7 +1184,7 @@
     },
     {
       "id": "ASTV.tr",
-      "num": 70,
+      "num": 68,
       "name": "AS TV",
       "groups": [
         "tr"
@@ -1233,7 +1201,7 @@
     },
     {
       "id": "Ekoturk.tr",
-      "num": 71,
+      "num": 69,
       "name": "Ekoturk",
       "groups": [
         "tr"
@@ -1250,7 +1218,7 @@
     },
     {
       "id": "FinansTurkTV.tr",
-      "num": 72,
+      "num": 70,
       "name": "Finans Turk TV",
       "groups": [
         "tr"
@@ -1267,7 +1235,7 @@
     },
     {
       "id": "FlashHaberTV.tr",
-      "num": 73,
+      "num": 71,
       "name": "Flash Haber TV",
       "groups": [
         "tr"
@@ -1284,7 +1252,7 @@
     },
     {
       "id": "TurkHaberTV.tr",
-      "num": 74,
+      "num": 72,
       "name": "TurkHaber TV",
       "groups": [
         "tr"
@@ -1301,7 +1269,7 @@
     },
     {
       "id": "Number1Ask.tr",
-      "num": 75,
+      "num": 73,
       "name": "Number 1 Ask",
       "groups": [
         "tr"
@@ -1318,7 +1286,7 @@
     },
     {
       "id": "Number1Damar.tr",
-      "num": 76,
+      "num": 74,
       "name": "Number 1 Damar",
       "groups": [
         "tr"
@@ -1335,7 +1303,7 @@
     },
     {
       "id": "Number1Dance.tr",
-      "num": 77,
+      "num": 75,
       "name": "Number 1 Dance",
       "groups": [
         "tr"
@@ -1352,7 +1320,7 @@
     },
     {
       "id": "PowerDance.tr",
-      "num": 78,
+      "num": 76,
       "name": "Power Dance",
       "groups": [
         "tr"
@@ -1369,7 +1337,7 @@
     },
     {
       "id": "PowerLove.tr",
-      "num": 79,
+      "num": 77,
       "name": "Power Love",
       "groups": [
         "tr"
@@ -1386,7 +1354,7 @@
     },
     {
       "id": "PowerTurkAkustik.tr",
-      "num": 80,
+      "num": 78,
       "name": "PowerTurk Akustik",
       "groups": [
         "tr"
@@ -1403,7 +1371,7 @@
     },
     {
       "id": "PowerTurkSlow.tr",
-      "num": 81,
+      "num": 79,
       "name": "PowerTurk Slow",
       "groups": [
         "tr"
@@ -1420,7 +1388,7 @@
     },
     {
       "id": "PowerTurkTaptaze.tr",
-      "num": 82,
+      "num": 80,
       "name": "PowerTurk Taptaze",
       "groups": [
         "tr"
@@ -1437,7 +1405,7 @@
     },
     {
       "id": "RadyoGunes.tr",
-      "num": 83,
+      "num": 81,
       "name": "Radyo Gunes",
       "groups": [
         "tr"
@@ -1454,7 +1422,7 @@
     },
     {
       "id": "AlZahraTVTurkish.tr",
-      "num": 84,
+      "num": 82,
       "name": "Al Zahra TV Turkish",
       "groups": [
         "tr"
@@ -1471,7 +1439,7 @@
     },
     {
       "id": "DiyarTV.tr",
-      "num": 85,
+      "num": 83,
       "name": "Diyar TV",
       "groups": [
         "tr"
@@ -1488,7 +1456,7 @@
     },
     {
       "id": "DostTV.tr",
-      "num": 86,
+      "num": 84,
       "name": "Dost TV",
       "groups": [
         "tr"
@@ -1505,7 +1473,7 @@
     },
     {
       "id": "AgroTV.tr",
-      "num": 87,
+      "num": 85,
       "name": "Agro TV",
       "groups": [
         "tr"
@@ -1522,7 +1490,7 @@
     },
     {
       "id": "BRTV.tr",
-      "num": 88,
+      "num": 86,
       "name": "BRTV",
       "groups": [
         "tr"
@@ -1539,7 +1507,7 @@
     },
     {
       "id": "CNBCe.tr",
-      "num": 89,
+      "num": 87,
       "name": "CNBC-e",
       "groups": [
         "tr"
@@ -1556,7 +1524,7 @@
     },
     {
       "id": "ESTV.tr",
-      "num": 90,
+      "num": 88,
       "name": "ES TV",
       "groups": [
         "tr"
@@ -1573,7 +1541,7 @@
     },
     {
       "id": "FBTV.tr",
-      "num": 91,
+      "num": 89,
       "name": "FB TV",
       "groups": [
         "tr"
@@ -1590,7 +1558,7 @@
     },
     {
       "id": "FortunaTV.tr",
-      "num": 92,
+      "num": 90,
       "name": "Fortuna TV",
       "groups": [
         "tr"
@@ -1607,7 +1575,7 @@
     },
     {
       "id": "KozaTV.tr",
-      "num": 93,
+      "num": 91,
       "name": "Koza TV",
       "groups": [
         "tr"
@@ -1624,7 +1592,7 @@
     },
     {
       "id": "LuysTV.tr",
-      "num": 94,
+      "num": 92,
       "name": "Luys TV",
       "groups": [
         "tr"
@@ -1641,7 +1609,7 @@
     },
     {
       "id": "OBBTV.tr",
-      "num": 95,
+      "num": 93,
       "name": "OBB TV",
       "groups": [
         "tr"
@@ -1658,7 +1626,7 @@
     },
     {
       "id": "PowerTV.tr",
-      "num": 96,
+      "num": 94,
       "name": "Power TV",
       "groups": [
         "tr"
@@ -1677,7 +1645,7 @@
     },
     {
       "id": "SabanTV.tr",
-      "num": 97,
+      "num": 95,
       "name": "Saban TV",
       "groups": [
         "tr"
@@ -1694,7 +1662,7 @@
     },
     {
       "id": "Sat7Turk.cy",
-      "num": 98,
+      "num": 96,
       "name": "Sat 7 Turk",
       "groups": [
         "tr"
@@ -1714,7 +1682,7 @@
     },
     {
       "id": "TempoTV.tr",
-      "num": 99,
+      "num": 97,
       "name": "Tempo TV",
       "groups": [
         "tr"
@@ -1731,7 +1699,7 @@
     },
     {
       "id": "TrabzonBuyuksehirBelediyesiTV.tr",
-      "num": 100,
+      "num": 98,
       "name": "Trabzon Buyuksehir Belediyesi TV",
       "groups": [
         "tr"
@@ -1748,7 +1716,7 @@
     },
     {
       "id": "TRTEBA.tr",
-      "num": 101,
+      "num": 99,
       "name": "TRT EBA",
       "groups": [
         "tr"
@@ -1765,7 +1733,7 @@
     },
     {
       "id": "TRTGenc.tr",
-      "num": 102,
+      "num": 100,
       "name": "TRT Genc",
       "groups": [
         "tr"
@@ -1782,7 +1750,7 @@
     },
     {
       "id": "TV1.tr",
-      "num": 103,
+      "num": 101,
       "name": "TV 1",
       "groups": [
         "tr"
@@ -1799,7 +1767,7 @@
     },
     {
       "id": "TV264.tr",
-      "num": 104,
+      "num": 102,
       "name": "TV 264",
       "groups": [
         "tr"
@@ -1816,7 +1784,7 @@
     },
     {
       "id": "TV42.tr",
-      "num": 105,
+      "num": 103,
       "name": "TV 42",
       "groups": [
         "tr"
@@ -1833,7 +1801,7 @@
     },
     {
       "id": "UrfaNatikTV.tr",
-      "num": 106,
+      "num": 104,
       "name": "Urfa Natik TV",
       "groups": [
         "tr"
@@ -1850,7 +1818,7 @@
     },
     {
       "id": "VavTV.tr",
-      "num": 107,
+      "num": 105,
       "name": "Vav TV",
       "groups": [
         "tr"
@@ -1867,7 +1835,7 @@
     },
     {
       "id": "BenguturkTV.tr",
-      "num": 108,
+      "num": 106,
       "name": "Benguturk TV",
       "groups": [
         "tr"
@@ -1884,7 +1852,7 @@
     },
     {
       "id": "DenizPostasiTV.tr",
-      "num": 109,
+      "num": 107,
       "name": "Deniz Postasi TV",
       "groups": [
         "tr"
@@ -1901,7 +1869,7 @@
     },
     {
       "id": "Kanal15.tr",
-      "num": 110,
+      "num": 108,
       "name": "Kanal 15",
       "groups": [
         "tr"
@@ -1918,7 +1886,7 @@
     },
     {
       "id": "Kanal26.tr",
-      "num": 111,
+      "num": 109,
       "name": "Kanal 26",
       "groups": [
         "tr"
@@ -1935,7 +1903,7 @@
     },
     {
       "id": "Kanal32.tr",
-      "num": 112,
+      "num": 110,
       "name": "Kanal 32",
       "groups": [
         "tr"
@@ -1952,7 +1920,7 @@
     },
     {
       "id": "Kanal58.tr",
-      "num": 113,
+      "num": 111,
       "name": "Kanal 58",
       "groups": [
         "tr"
@@ -1969,7 +1937,7 @@
     },
     {
       "id": "KanalFirat.tr",
-      "num": 114,
+      "num": 112,
       "name": "Kanal Firat",
       "groups": [
         "tr"
@@ -1986,7 +1954,7 @@
     },
     {
       "id": "KanalV.tr",
-      "num": 115,
+      "num": 113,
       "name": "Kanal V",
       "groups": [
         "tr"
@@ -2003,7 +1971,7 @@
     },
     {
       "id": "KentTurk.tr",
-      "num": 116,
+      "num": 114,
       "name": "Kent Turk",
       "groups": [
         "tr"
@@ -2020,7 +1988,7 @@
     },
     {
       "id": "LineTV.tr",
-      "num": 117,
+      "num": 115,
       "name": "Line TV",
       "groups": [
         "tr"
@@ -2037,7 +2005,7 @@
     },
     {
       "id": "MaviKaradenizTV.tr",
-      "num": 118,
+      "num": 116,
       "name": "MaviKaradeniz TV",
       "groups": [
         "tr"
@@ -2054,7 +2022,7 @@
     },
     {
       "id": "DHA.tr",
-      "num": 119,
+      "num": 117,
       "name": "DHA",
       "groups": [
         "tr"
@@ -2071,7 +2039,7 @@
     },
     {
       "id": "Haber61TV.tr",
-      "num": 120,
+      "num": 118,
       "name": "Haber61 TV",
       "groups": [
         "tr"
@@ -2090,7 +2058,7 @@
     },
     {
       "id": "LifeTV.tr",
-      "num": 121,
+      "num": 119,
       "name": "Life TV",
       "groups": [
         "tr"
@@ -2107,7 +2075,7 @@
     },
     {
       "id": "CiftciTV.tr",
-      "num": 122,
+      "num": 120,
       "name": "Ciftci TV",
       "groups": [
         "tr"
@@ -2124,7 +2092,7 @@
     },
     {
       "id": "ETVManisa.tr",
-      "num": 123,
+      "num": 121,
       "name": "ETV Manisa",
       "groups": [
         "tr"
@@ -2141,7 +2109,7 @@
     },
     {
       "id": "IcelTV.tr",
-      "num": 124,
+      "num": 122,
       "name": "Icel TV",
       "groups": [
         "tr"
@@ -2158,7 +2126,7 @@
     },
     {
       "id": "MercanTV.tr",
-      "num": 125,
+      "num": 123,
       "name": "Mercan TV",
       "groups": [
         "tr"
@@ -2175,7 +2143,7 @@
     },
     {
       "id": "SpacetoonTurkey.tr",
-      "num": 126,
+      "num": 124,
       "name": "Spacetoon Turkey",
       "groups": [
         "tr"
@@ -2192,7 +2160,7 @@
     },
     {
       "id": "SunRTV.tr",
-      "num": 127,
+      "num": 125,
       "name": "Sun RTV",
       "groups": [
         "tr"
@@ -2209,7 +2177,7 @@
     },
     {
       "id": "TonTV.tr",
-      "num": 128,
+      "num": 126,
       "name": "Ton TV",
       "groups": [
         "tr"
@@ -2226,7 +2194,7 @@
     },
     {
       "id": "TV41.tr",
-      "num": 129,
+      "num": 127,
       "name": "TV 41",
       "groups": [
         "tr"
@@ -2243,7 +2211,7 @@
     },
     {
       "id": "TV52.tr",
-      "num": 130,
+      "num": 128,
       "name": "TV 52",
       "groups": [
         "tr"
@@ -2260,7 +2228,7 @@
     },
     {
       "id": "TVDen.tr",
-      "num": 131,
+      "num": 129,
       "name": "TV Den",
       "groups": [
         "tr"
@@ -2490,9 +2458,13 @@
         "hlspackager.akamaized.net",
         "live.kwikmotion.com"
       ],
+      "static": [
+        "https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8"
+      ],
       "types": {
         "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8": "hls",
-        "https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8": "hls"
+        "https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8": "hls",
+        "https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8": "hls"
       }
     },
     {
@@ -2600,8 +2572,182 @@
       }
     },
     {
-      "id": "x.Kurd7TV",
+      "id": "KurdMaxSorani.iq",
       "num": 219,
+      "name": "KurdMax Sorani",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/JkK8HG8.png",
+      "allowHosts": [
+        "stream.kurdmax.tv"
+      ],
+      "static": [
+        {
+          "url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8",
+          "ref": "https://kurdmax.tv/"
+        }
+      ],
+      "types": {
+        "https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KurdMaxKurmanci.iq",
+      "num": 220,
+      "name": "KurdMax Kurmanci",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/5urcbM5.png",
+      "allowHosts": [
+        "stream.kurdmax.tv"
+      ],
+      "static": [
+        {
+          "url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
+          "ref": "https://kurdmax.tv/"
+        }
+      ],
+      "types": {
+        "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.KurdMaxBadini",
+      "num": 221,
+      "name": "KurdMax Badînî",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "6476e46b58f91.streamlock.net"
+      ],
+      "static": [
+        {
+          "url": "https://6476e46b58f91.streamlock.net/liveTrans/KurdmaxBadine0!/playlist.m3u8",
+          "ref": "https://kurdmax.tv/"
+        }
+      ],
+      "types": {}
+    },
+    {
+      "id": "KurdMaxShow.iq",
+      "num": 222,
+      "name": "KurdMax Show",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/XTmyGmL.png",
+      "allowHosts": [
+        "stream.kurdmaxshow.tv",
+        "6476e46b58f91.streamlock.net"
+      ],
+      "static": [
+        {
+          "url": "https://stream.kurdmaxshow.tv/app/kurdmaxshow-sorani/llhls.m3u8",
+          "ref": "https://kurdmax.tv/"
+        },
+        {
+          "url": "https://6476e46b58f91.streamlock.net/liveTrans/SHOW2/playlist.m3u8",
+          "ref": "https://kurdmax.tv/"
+        }
+      ],
+      "types": {}
+    },
+    {
+      "id": "KurdMaxMusic.iq",
+      "num": 223,
+      "name": "KurdMax Music",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/otnIdEu.png",
+      "allowHosts": [
+        "6476e46b58f91.streamlock.net"
+      ],
+      "static": [
+        {
+          "url": "https://6476e46b58f91.streamlock.net/music/livestream/playlist.m3u8",
+          "ref": "https://kurdmax.tv/"
+        }
+      ],
+      "types": {}
+    },
+    {
+      "id": "GaliKurdistan.iq",
+      "num": 224,
+      "name": "Gali Kurdistan",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Jd9DywP.png",
+      "allowHosts": [
+        "live.host247.net"
+      ],
+      "static": [
+        "https://live.host247.net/gk/gksat/playlist.m3u8"
+      ],
+      "types": {
+        "https://live.host247.net/gk/gksat/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KirkukTV.iq",
+      "num": 225,
+      "name": "Kirkuk TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/SPslJS4.png",
+      "allowHosts": [
+        "live.kirkuklive.live"
+      ],
+      "static": [
+        "https://live.kirkuklive.live/hls/stream/index.m3u8"
+      ],
+      "types": {
+        "https://live.kirkuklive.live/hls/stream/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.KhakTV",
+      "num": 226,
+      "name": "Khak TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "bblserver.ddns.net"
+      ],
+      "static": [
+        "http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8"
+      ],
+      "types": {
+        "http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.Kurd7TV",
+      "num": 227,
       "name": "Kurd7 TV",
       "groups": [
         "ku"
@@ -2621,7 +2767,7 @@
     },
     {
       "id": "x.SoranEntertainment",
-      "num": 220,
+      "num": 228,
       "name": "Soran Entertainment",
       "groups": [
         "ku"
@@ -2641,7 +2787,7 @@
     },
     {
       "id": "x.RanyaTV",
-      "num": 221,
+      "num": 229,
       "name": "Ranya TV",
       "groups": [
         "ku"
@@ -2661,7 +2807,7 @@
     },
     {
       "id": "x.SharTV",
-      "num": 222,
+      "num": 230,
       "name": "Shar TV",
       "groups": [
         "ku"
@@ -2681,7 +2827,7 @@
     },
     {
       "id": "x.REDTV",
-      "num": 223,
+      "num": 231,
       "name": "RED TV",
       "groups": [
         "ku"
@@ -2701,7 +2847,7 @@
     },
     {
       "id": "x.KidCoTV",
-      "num": 224,
+      "num": 232,
       "name": "KidCo TV",
       "groups": [
         "ku"
@@ -2721,7 +2867,7 @@
     },
     {
       "id": "x.AshtiQuranTV",
-      "num": 225,
+      "num": 233,
       "name": "Ashti Quran TV",
       "groups": [
         "ku"
@@ -2741,7 +2887,7 @@
     },
     {
       "id": "x.IMKQuranTV",
-      "num": 226,
+      "num": 234,
       "name": "IMK Quran TV",
       "groups": [
         "ku"
@@ -2761,7 +2907,7 @@
     },
     {
       "id": "4Kurd.fr",
-      "num": 227,
+      "num": 235,
       "name": "4Kurd",
       "groups": [
         "ku"
@@ -2778,7 +2924,7 @@
     },
     {
       "id": "AmozhgaryTV.iq",
-      "num": 228,
+      "num": 236,
       "name": "Amozhgary TV",
       "groups": [
         "ku"
@@ -2795,7 +2941,7 @@
     },
     {
       "id": "FarmodaTV.iq",
-      "num": 229,
+      "num": 237,
       "name": "FarmodaTV",
       "groups": [
         "ku"
@@ -2812,7 +2958,7 @@
     },
     {
       "id": "AVAMedia.iq",
-      "num": 230,
+      "num": 238,
       "name": "AVA Media",
       "groups": [
         "ku"
@@ -2830,7 +2976,7 @@
     },
     {
       "id": "AvarTV.iq",
-      "num": 231,
+      "num": 239,
       "name": "Avar TV",
       "groups": [
         "ku"
@@ -2847,7 +2993,7 @@
     },
     {
       "id": "EmanTv.iq",
-      "num": 232,
+      "num": 240,
       "name": "EmanTv",
       "groups": [
         "ku"
@@ -2869,7 +3015,7 @@
     },
     {
       "id": "IlkeTV.tr",
-      "num": 233,
+      "num": 241,
       "name": "Ilke TV",
       "groups": [
         "ku"
@@ -2886,7 +3032,7 @@
     },
     {
       "id": "KurdChannel.iq",
-      "num": 234,
+      "num": 242,
       "name": "Kurd Channel",
       "groups": [
         "ku"
@@ -2903,7 +3049,7 @@
     },
     {
       "id": "Mixkurdy.iq",
-      "num": 235,
+      "num": 243,
       "name": "Mixkurdy",
       "groups": [
         "ku"
@@ -2920,7 +3066,7 @@
     },
     {
       "id": "SercemTV.tr",
-      "num": 236,
+      "num": 244,
       "name": "Sercem TV",
       "groups": [
         "ku"
@@ -2937,7 +3083,7 @@
     },
     {
       "id": "AfarinTV.iq",
-      "num": 237,
+      "num": 245,
       "name": "Afarin TV",
       "groups": [
         "ku"
@@ -2962,7 +3108,7 @@
     },
     {
       "id": "NRTTV.iq",
-      "num": 238,
+      "num": 246,
       "name": "NRT TV",
       "groups": [
         "ku"
@@ -2971,13 +3117,17 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/uGKGtbW.png",
       "allowHosts": [
-        "media.streambrothers.com"
+        "media.streambrothers.com",
+        "live20.bozztv.com"
+      ],
+      "static": [
+        "https://live20.bozztv.com/giatv/giatv-nrt/nrt/chunks.m3u8"
       ],
       "types": {}
     },
     {
       "id": "KurdistanTV.iq",
-      "num": 239,
+      "num": 247,
       "name": "Kurdistan TV",
       "groups": [
         "ku"
@@ -2993,8 +3143,46 @@
       }
     },
     {
+      "id": "SpedaTV.iq",
+      "num": 248,
+      "name": "Speda TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/va3TVSd.jpg",
+      "allowHosts": [
+        "s1.ettehadlive.com",
+        "spedanet.store"
+      ],
+      "static": [
+        "https://s1.ettehadlive.com/live/79/playlist.m3u8",
+        "https://spedanet.store/upload/images/spedahd.m3u8"
+      ],
+      "types": {}
+    },
+    {
+      "id": "KNNChannel.iq",
+      "num": 249,
+      "name": "KNN Channel",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": null,
+      "allowHosts": [
+        "silicon.kurdlive.xyz"
+      ],
+      "static": [
+        "https://silicon.kurdlive.xyz/live/knnHD/playlist.m3u8"
+      ],
+      "types": {}
+    },
+    {
       "id": "AtrakTV.ir",
-      "num": 240,
+      "num": 250,
       "name": "Atrak TV",
       "groups": [
         "ku"
@@ -3011,7 +3199,7 @@
     },
     {
       "id": "WestAzerbaijanTV.ir",
-      "num": 241,
+      "num": 251,
       "name": "West Azerbaijan TV",
       "groups": [
         "ku"
@@ -3028,7 +3216,7 @@
     },
     {
       "id": "ZoomNews.us",
-      "num": 242,
+      "num": 252,
       "name": "Zoom News",
       "groups": [
         "ku"
@@ -3043,7 +3231,7 @@
     },
     {
       "id": "AfarinBaxcha.iq",
-      "num": 243,
+      "num": 253,
       "name": "Afarin Baxcha",
       "groups": [
         "ku"
@@ -3058,7 +3246,7 @@
     },
     {
       "id": "AlIraqiaKurdish.iq",
-      "num": 244,
+      "num": 254,
       "name": "Al Iraqia Kurdish",
       "groups": [
         "ku"
@@ -3075,7 +3263,7 @@
     },
     {
       "id": "AryenTV.se",
-      "num": 245,
+      "num": 255,
       "name": "Aryen TV",
       "groups": [
         "ku"

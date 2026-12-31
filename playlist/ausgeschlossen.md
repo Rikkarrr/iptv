@@ -1,7 +1,7 @@
 # Nicht in Omas Liste
 
-Stand: 2026-12-31 19:12 UTC, getestet von einem deutschen Anschluss.
-In der Liste: **210 Sender**.
+Stand: 2026-12-31 19:20 UTC, getestet von einem deutschen Anschluss.
+In der Liste: **218 Sender**.
 
 ## Grenzfälle: nur über eine nackte IP-Adresse (3)
 
@@ -29,29 +29,35 @@ Ob der Server dem Sender selbst gehört, ist nicht erkennbar. Zum Freischalten d
 - OlayTurk TV: eingestellt
 - Tivibu Spor: Bezahlsender
 
-## Trotz Störung im Test behalten (wichtige Sender oder kurdische Gruppe) (10)
+## Trotz Störung im Test behalten (wichtige Sender oder kurdische Gruppe) (14)
 
 - Show TV: Zeitüberschreitung
-- TJK TV: Zeitüberschreitung
 - Afarin Baxcha: TLS-Fehler
 - Al Iraqia Kurdish: HTTP 500 (segment)
 - Aryen TV: Zeitüberschreitung
 - Atrak TV: Server unbekannt
 - Kurdistan TV: HTTP 404 (variante)
-- NRT TV: HTTP 404 (playlist)
+- NRT TV: HTTP 404 (playlist) / TLS-Fehler
 - West Azerbaijan TV: Server unbekannt
 - Zoom News: HTTP 521 (playlist)
+- KurdMax Badînî: Zeitüberschreitung
+- KurdMax Show: Zeitüberschreitung / Zeitüberschreitung
+- KurdMax Music: Zeitüberschreitung
+- Speda TV: HTTP 404 (playlist) / Server unbekannt
+- KNN Channel: HTTP 441 (playlist)
 
-## Gerade nicht erreichbar (kommt beim nächsten Lauf evtl. dazu) (9)
+## Gerade nicht erreichbar (kommt beim nächsten Lauf evtl. dazu) (11)
 
 - Aras TV: HTTP 404 (variante)
 - Bir TV: HTTP 404 (playlist)
 - Guneydogu TV: HTTP 404 (playlist)
+- HTSpor TV: HTTP 401 (segment)
 - Tele 1: HTTP 404 (playlist)
 - TJK TV 2: HTTP 401 (playlist)
 - TRT 2: HTTP 403 (playlist)
 - TRT Belgesel: HTTP 403 (playlist)
 - TRT Spor: HTTP 403 (playlist)
+- TRT Spor Yildiz: HTTP 403 (segment)
 - TV8: HTTP 401 (segment)
 
 ## Nicht türkischsprachig (aus der Türkei-Liste) (12)

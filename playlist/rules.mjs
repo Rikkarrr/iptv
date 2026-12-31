@@ -40,6 +40,8 @@ export const PRIORITY = {
     'RudawTV.iq', 'Kurdistan24.iq', 'ZagrosTV.iq', 'Kurdsat.iq', 'KurdsatNews.iq', 'RonahiTV.sy', 'SterkTV.be',
     'RojavaTV.sy', 'TRTKurdi.tr', 'ZarokTV.tr', 'x.ZarokTVSorani', 'WaarTV.iq', 'Channel8.iq', 'NRTTV.iq',
     'KurdistanTV.iq', 'MedMuzik.tr', 'CiraTV.de', 'JinTV.nl', 'KomalaTV.se', 'PayamTV.iq', 'WelatTV.sy',
+    'KurdMaxSorani.iq', 'KurdMaxKurmanci.iq', 'x.KurdMaxBadini', 'KurdMaxShow.iq', 'KurdMaxMusic.iq',
+    'GaliKurdistan.iq', 'SpedaTV.iq', 'KNNChannel.iq', 'KirkukTV.iq', 'x.KhakTV',
     'x.Kurd7TV', 'x.SoranEntertainment', 'x.RanyaTV', 'x.SharTV', 'x.REDTV', 'x.KidCoTV',
     'x.AshtiQuranTV', 'x.IMKQuranTV',
   ],
@@ -105,6 +107,29 @@ export const EXTRA_STREAMS = [
   { id: 'AfarinTV.iq', urls: ['http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8',
     'http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8'] },
   { id: 'EmanTv.iq', urls: ['http://avrstream.com:1935/live/emantv/playlist.m3u8'] },
+  { id: 'WaarTV.iq', urls: ['https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8'] },
+  { id: 'KirkukTV.iq', group: 'ku', urls: ['https://live.kirkuklive.live/hls/stream/index.m3u8'] },
+  { id: 'x.KhakTV', name: 'Khak TV', group: 'ku', urls: ['http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8'] },
+
+  // --- Auf ausdrücklichen Wunsch (31.12.2026): Speda, KurdMax, GK, KNN, NRT ---
+  // Quellen: kurdtvs.net/iptv.php und die Player von kurdin.net. KurdMax verlangt die eigene Webseite als Referer.
+  // Nicht alle Adressen gehören sicher dem Sender (Speda: ettehadlive/spedanet, NRT: bozztv, KNN: kurdlive.xyz).
+  { id: 'KurdMaxSorani.iq', group: 'ku', ref: 'https://kurdmax.tv/',
+    urls: ['https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8'] },
+  { id: 'KurdMaxKurmanci.iq', group: 'ku', ref: 'https://kurdmax.tv/',
+    urls: ['https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8'] },
+  { id: 'x.KurdMaxBadini', name: 'KurdMax Badînî', group: 'ku', ref: 'https://kurdmax.tv/',
+    urls: ['https://6476e46b58f91.streamlock.net/liveTrans/KurdmaxBadine0!/playlist.m3u8'] },
+  { id: 'KurdMaxShow.iq', group: 'ku', ref: 'https://kurdmax.tv/',
+    urls: ['https://stream.kurdmaxshow.tv/app/kurdmaxshow-sorani/llhls.m3u8',
+      'https://6476e46b58f91.streamlock.net/liveTrans/SHOW2/playlist.m3u8'] },
+  { id: 'KurdMaxMusic.iq', group: 'ku', ref: 'https://kurdmax.tv/',
+    urls: ['https://6476e46b58f91.streamlock.net/music/livestream/playlist.m3u8'] },
+  { id: 'GaliKurdistan.iq', group: 'ku', urls: ['https://live.host247.net/gk/gksat/playlist.m3u8'] },
+  { id: 'SpedaTV.iq', group: 'ku',
+    urls: ['https://s1.ettehadlive.com/live/79/playlist.m3u8', 'https://spedanet.store/upload/images/spedahd.m3u8'] },
+  { id: 'KNNChannel.iq', group: 'ku', urls: ['https://silicon.kurdlive.xyz/live/knnHD/playlist.m3u8'] },
+  { id: 'NRTTV.iq', urls: ['https://live20.bozztv.com/giatv/giatv-nrt/nrt/chunks.m3u8'] },
 ];
 
 // Sprachen, die in die türkische Gruppe dürfen (iptv-org-Sprachcodes)

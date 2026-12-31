@@ -118,3 +118,11 @@ test('buildList übernimmt Zusatz-Adressen (static) hinter den iptv-org-Adressen
   assert.deepEqual(list.channels[0].streams.map((s) => s.url), ['https://a.example/hd.m3u8', 'http://z.example/live/playlist.m3u8']);
   assert.equal(list.channels[1].streams[0].type, 'hls');
 });
+
+test('buildList gibt den Referer von Zusatz-Adressen weiter', () => {
+  const cur = { groups: curation.groups, channels: [
+    { id: 'x.R', num: 250, name: 'R', groups: ['ku'], allowHosts: ['r.example'], static: [{ url: 'https://r.example/a.m3u8', ref: 'https://r.example/' }] },
+  ] };
+  const { list } = buildList(cur, [], null);
+  assert.equal(list.channels[0].streams[0].ref, 'https://r.example/');
+});
