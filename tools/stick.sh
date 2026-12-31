@@ -7,6 +7,7 @@
 #   tools/stick.sh home-off              Home-Taste wieder normal (Google-Startbildschirm)
 #   tools/stick.sh wifi "NAME" "PASSWORT" WLAN vorab speichern (z. B. Omas WLAN)
 #   tools/stick.sh cmd --es channel TRT1.tr   Befehl an die App (siehe Receivers.kt)
+#   tools/stick.sh say "Text" [Sekunden]  Mitteilung mittig auf dem Fernseher (Standard 5 s)
 #   tools/stick.sh status                Gerät, App-Version, Startbildschirm, Speicher
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -49,6 +50,9 @@ case "${1:-}" in
   wifi)
     adb_ shell cmd wifi add-network "$2" wpa2 "$3"
     adb_ shell cmd wifi list-networks
+    ;;
+  say)
+    adb_ shell am broadcast -n "$PKG/.DebugReceiver" -a tv.omatv.CMD --es say "'$2'" --es sec "${3:-5}"
     ;;
   cmd)
     shift

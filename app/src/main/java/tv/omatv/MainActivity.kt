@@ -58,6 +58,7 @@ class MainActivity : Activity(), PlayerController.Listener {
     private lateinit var adminItems: LinearLayout
     private lateinit var adminInfo: TextView
     private lateinit var status: TextView
+    private lateinit var announce: TextView
 
     private val lang get() = prefs.lang
     private fun t(key: String, vararg args: Any) = Strings.get(lang, key, *args)
@@ -315,6 +316,7 @@ class MainActivity : Activity(), PlayerController.Listener {
     }
 
     private val hideStatus = Runnable { status.visibility = View.GONE }
+    private val hideAnnounce = Runnable { announce.visibility = View.GONE }
 
     private fun showStatus(text: String, ms: Long = 4_000) {
         status.text = text
@@ -603,6 +605,14 @@ class MainActivity : Activity(), PlayerController.Listener {
         if (has("admin")) showAdmin()
         if (has("list")) showList()
         if (has("close")) { hideAdmin(); hideList() }
+        str("say")?.takeIf { it.isNotBlank() }?.let { text ->
+            val sec = (str("sec")?.toLongOrNull() ?: 5L).coerceIn(1L, 60L)
+            Log.i(TAG, "SAY ${sec}s: $text")
+            announce.text = text
+            announce.visibility = View.VISIBLE
+            ui.removeCallbacks(hideAnnounce)
+            ui.postDelayed(hideAnnounce, sec * 1000)
+        }
         if (has("update")) io.execute { checkUpdate(silent = false) }
         if (has("test")) { hideAdmin(); hideList(); startTest() }
         if (has("info")) {
@@ -633,6 +643,7 @@ class MainActivity : Activity(), PlayerController.Listener {
         adminItems = findViewById(R.id.adminItems)
         adminInfo = findViewById(R.id.adminInfo)
         status = findViewById(R.id.status)
+        announce = findViewById(R.id.announce)
     }
 
     companion object {
