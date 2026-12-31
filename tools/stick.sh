@@ -13,6 +13,9 @@ cd "$(dirname "$0")/.."
 PKG=tv.omatv
 APK=app/build/outputs/apk/release/app-release.apk
 GTV_LAUNCHER=com.google.android.apps.tv.launcherx
+# Ohne Google-Startbildschirm legt sich sonst der Einrichtungsassistent unsichtbar
+# über alles und fängt die Fernbedienung ab. Deshalb beide abschalten.
+GTV_SETUP=com.google.android.tungsten.setupwraith
 
 adb_() { adb "$@"; }
 
@@ -27,12 +30,15 @@ case "${1:-}" in
     echo "Installiert. Autostart nach dem Hochfahren erlaubt."
     ;;
   home-on)
-    adb_ shell cmd package set-home-activity "$PKG/.MainActivity" || true
     adb_ shell pm disable-user --user 0 "$GTV_LAUNCHER"
+    adb_ shell pm disable-user --user 0 "$GTV_SETUP"
+    adb_ shell cmd package set-home-activity "$PKG/.MainActivity" || true
     adb_ shell input keyevent KEYCODE_HOME
+    adb_ shell cmd package resolve-activity --brief -c android.intent.category.HOME -a android.intent.action.MAIN | tail -1
     echo "Oma TV ist Startbildschirm. Rückgängig: tools/stick.sh home-off"
     ;;
   home-off)
+    adb_ shell pm enable "$GTV_SETUP"
     adb_ shell pm enable "$GTV_LAUNCHER"
     adb_ shell input keyevent KEYCODE_HOME
     ;;

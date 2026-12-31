@@ -10,6 +10,7 @@ import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.VideoSize
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.DefaultLoadControl
@@ -63,6 +64,10 @@ class PlayerController(private val context: Context, private val listener: Liste
                 Player.STATE_ENDED -> fail("ended")
                 else -> Unit
             }
+        }
+
+        override fun onVideoSizeChanged(videoSize: VideoSize) {
+            if (videoSize.width > 0) Log.i(TAG, "VIDEO id=${channel?.id} ${videoSize.width}x${videoSize.height}")
         }
 
         override fun onPlayerError(error: PlaybackException) {

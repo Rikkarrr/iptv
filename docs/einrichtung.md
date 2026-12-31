@@ -17,7 +17,7 @@ tools/stick.sh pair 192.168.2.50:41234 123456   # Werte vom Bildschirm "Mit Code
 tools/stick.sh connect 192.168.2.50:39555       # IP:Port oben unter "Kabelloses Debugging"
 ./gradlew.bat assembleRelease
 tools/stick.sh install
-tools/stick.sh home-on                          # Oma TV wird Startbildschirm
+tools/stick.sh home-on                          # Oma TV wird Startbildschirm (Google-Startbildschirm und Einrichtungsassistent aus)
 tools/stick.sh wifi "Omas WLAN" "Passwort"      # optional: Omas WLAN vorab speichern
 tools/stick.sh status
 ```
@@ -54,7 +54,8 @@ Kommt beim Installieren eine Rückfrage von **Play Protect** auf den Bildschirm:
 
 ## Rückgängig machen
 
-- Google-TV-Startbildschirm zurück: `tools/stick.sh home-off`
+- Google-TV-Startbildschirm zurück: `tools/stick.sh home-off` (schaltet Startbildschirm und Einrichtungsassistent wieder ein)
+- Nicht nur den Google-Startbildschirm abschalten: Sonst legt sich der Einrichtungsassistent unsichtbar über Oma TV, und die Fernbedienung reagiert nicht mehr.
 - Ohne PC: OK 5 Sekunden halten > Android-Einstellungen > Apps > Oma TV > Deinstallieren. Danach erscheint der Google-TV-Startbildschirm erst wieder nach `home-off` oder einem Zurücksetzen auf Werkseinstellungen.
 
 ## Wichtig
