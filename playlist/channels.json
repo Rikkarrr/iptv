@@ -2,19 +2,19 @@
   "note": "Senderauswahl für Oma-TV. Von Hand änderbar: name, num, groups, enabled. allowHosts = erlaubte Server.",
   "groups": [
     {
-      "id": "tr",
-      "name": {
-        "de": "Türkisch",
-        "tr": "Türkçe",
-        "ku": "Tirkî"
-      }
-    },
-    {
       "id": "ku",
       "name": {
         "de": "Kurdisch",
         "tr": "Kürtçe",
         "ku": "Kurdî"
+      }
+    },
+    {
+      "id": "tr",
+      "name": {
+        "de": "Türkisch",
+        "tr": "Türkçe",
+        "ku": "Tirkî"
       }
     },
     {

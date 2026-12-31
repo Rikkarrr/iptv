@@ -1,8 +1,9 @@
 // Auswahlregeln. Hier wird entschieden, was in Omas Liste darf.
 
 export const GROUPS = [
-  { id: 'tr', name: { de: 'Türkisch', tr: 'Türkçe', ku: 'Tirkî' }, firstNum: 1 },
+  // Reihenfolge = Reihenfolge in der Senderliste (Kurdisch zuerst, Omas Wunsch)
   { id: 'ku', name: { de: 'Kurdisch', tr: 'Kürtçe', ku: 'Kurdî' }, firstNum: 201 },
+  { id: 'tr', name: { de: 'Türkisch', tr: 'Türkçe', ku: 'Tirkî' }, firstNum: 1 },
   { id: 'sy', name: { de: 'Syrien', tr: 'Suriye', ku: 'Sûriye' }, firstNum: 301 },
   { id: 'de', name: { de: 'Deutsch', tr: 'Almanca', ku: 'Almanî' }, firstNum: 401 },
 ];

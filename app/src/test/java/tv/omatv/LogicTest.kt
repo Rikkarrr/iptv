@@ -126,7 +126,7 @@ class LogicTest {
         assertTrue("site/channels.json fehlt", f.exists())
         val real = ChannelList.parse(f.readText())
         assertTrue(real.channels.size > 100)
-        assertEquals(listOf("tr", "ku", "sy", "de"), real.visibleGroups.map { it.id })
+        assertEquals(listOf("ku", "tr", "sy", "de"), real.visibleGroups.map { it.id })
         val nums = real.channels.map { it.num }
         assertEquals("Nummern doppelt", nums.size, nums.toSet().size)
         assertTrue(real.channels.all { ch -> ch.streams.all { it.url.startsWith("http") } })

@@ -2,19 +2,19 @@
  "format": 1,
  "groups": [
   {
-   "id": "tr",
-   "name": {
-    "de": "Türkisch",
-    "tr": "Türkçe",
-    "ku": "Tirkî"
-   }
-  },
-  {
    "id": "ku",
    "name": {
     "de": "Kurdisch",
     "tr": "Kürtçe",
     "ku": "Kurdî"
+   }
+  },
+  {
+   "id": "tr",
+   "name": {
+    "de": "Türkisch",
+    "tr": "Türkçe",
+    "ku": "Tirkî"
    }
   },
   {
@@ -4098,5 +4098,5 @@
    ]
   }
  ],
- "generated": "2026-12-31T21:06:01.953Z"
+ "generated": "2026-12-31T21:07:35.743Z"
 }
