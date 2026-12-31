@@ -35,6 +35,12 @@ class Updater(private val context: Context) {
         return try {
             val release = parseRelease(httpText(versionUrl), versionUrl)
             if (!isNewer(release.versionCode, BuildConfig.VERSION_CODE)) return Result.NoUpdate
+            // Ohne Freigabe "unbekannte Apps installieren" würde Android Oma einen Dialog zeigen.
+            // Der Strong-Stick setzt diese Freigabe bei jedem Neustart zurück. Dann: später nochmal.
+            if (!context.packageManager.canRequestPackageInstalls()) {
+                Log.i(TAG, "UPDATE ${release.versionName} wartet: keine Installationsfreigabe")
+                return Result.Failed("keine Installationsfreigabe")
+            }
             Log.i(TAG, "UPDATE found ${release.versionName} (${release.versionCode}), loading ${release.apkUrl}")
             val apk = download(release.apkUrl, File(context.cacheDir, "update.apk"))
             val sum = sha256(apk)

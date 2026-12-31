@@ -51,6 +51,7 @@ Kommt beim Installieren eine Rückfrage von **Play Protect** auf den Bildschirm:
 - **App-Update aus der Ferne (automatisch):** In `gradle.properties` `omatv.versionCode` um 1 erhöhen und `omatv.versionName` anpassen, dann `tools/release.sh` ausführen, committen und pushen. Die App prüft beim Start und alle 6 Stunden `…/app/version.json`, lädt die neue Version, prüft die Prüfsumme und installiert sich ohne Rückfrage neu. Sie muss dafür ihr eigener Installer sein; das erledigt `tools/stick.sh install` (`adb install -i tv.omatv`). Android nimmt nur Updates mit deinem Signierschlüssel an.
 - **App-Update per Kabel/WLAN (Notfall):** Stick im selben WLAN wie der PC: `tools/stick.sh connect IP:5555`, dann `tools/stick.sh install`. Dieser Stick (Strong LEAP-UNA+) lässt adb dauerhaft auf Port 5555 zu, auch nach einem Neustart. Die IP steht unter Einstellungen > Netzwerk.
 - **Von Hand prüfen:** OK 5 Sekunden halten > "App-Update suchen".
+- **Einschränkung beim Selbst-Update:** Der Strong-Stick setzt die Freigabe "unbekannte Apps installieren" bei jedem Neustart zurück (z. B. nach Stromausfall). Dann wartet das Update, ohne Oma einen Dialog zu zeigen. Freigabe wieder setzen: `tools/stick.sh install` vom PC, oder am Stick unter Einstellungen > Apps > Sicherheit & Einschränkungen > Unbekannte Quellen > Oma TV einschalten. Damit der Stick selten neu startet: mit Netzteil betreiben, nicht über den USB des Fernsehers.
 
 ## Rückgängig machen
 
