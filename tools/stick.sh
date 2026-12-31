@@ -21,8 +21,9 @@ case "${1:-}" in
   connect) adb_ connect "$2"; adb_ devices -l ;;
   install)
     [ -f "$APK" ] || { echo "Erst bauen: ./gradlew.bat assembleRelease"; exit 1; }
-    adb_ install -r "$APK"
+    adb_ install -r -i "$PKG" "$APK"   # -i: App ist ihr eigener Installer -> Selbst-Update ohne Rückfrage
     adb_ shell appops set "$PKG" SYSTEM_ALERT_WINDOW allow
+    adb_ shell appops set "$PKG" REQUEST_INSTALL_PACKAGES allow
     echo "Installiert. Autostart nach dem Hochfahren erlaubt."
     ;;
   home-on)

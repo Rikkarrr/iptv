@@ -18,6 +18,7 @@ node playlist/build.mjs            # Liste aus der Auswahl bauen
 node playlist/check.mjs --all      # alle Adressen testen -> playlist/sendertest.md
 node --test "playlist/test/*.test.mjs"
 ./gradlew.bat testDebugUnitTest assembleRelease   # App bauen
+bash tools/release.sh              # neue App-Version nach site/app/ (Selbst-Update auf dem Stick)
 ```
 
 - Sender ausblenden: in `playlist/channels.json` bei dem Sender `"enabled": false` setzen, hochladen.

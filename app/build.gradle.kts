@@ -18,8 +18,8 @@ android {
         applicationId = "tv.omatv"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = providers.gradleProperty("omatv.versionCode").get().toInt()
+        versionName = providers.gradleProperty("omatv.versionName").get()
         val listUrl = providers.gradleProperty("omatv.listUrl").getOrElse("")
         buildConfigField("String", "LIST_URL", "\"$listUrl\"")
     }

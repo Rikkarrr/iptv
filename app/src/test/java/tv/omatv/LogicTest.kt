@@ -99,6 +99,18 @@ class LogicTest {
         assertEquals("de", Strings.next("ku"))
     }
 
+    @Test fun updateAdresseUndVersion() {
+        assertEquals("https://u.github.io/iptv/app/version.json", Updater.versionUrl("https://u.github.io/iptv/channels.json"))
+        assertNull(Updater.versionUrl(""))
+        val r = Updater.parseRelease(
+            """{"versionCode":3,"versionName":"1.2","apk":"oma-tv-3.apk","sha256":"ab"}""",
+            "https://u.github.io/iptv/app/version.json",
+        )
+        assertEquals("https://u.github.io/iptv/app/oma-tv-3.apk", r.apkUrl)
+        assertTrue(Updater.isNewer(3, 2))
+        assertTrue(!Updater.isNewer(2, 2))
+    }
+
     @Test fun echteSenderlisteIstLesbar() {
         val f = File("../site/channels.json")
         assertTrue("site/channels.json fehlt", f.exists())

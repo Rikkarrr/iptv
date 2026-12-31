@@ -48,7 +48,9 @@ Kommt beim Installieren eine Rückfrage von **Play Protect** auf den Bildschirm:
 
 - **Sender reparieren, entfernen, umbenennen:** `playlist/channels.json` auf GitHub ändern. Die App holt die Liste beim Start und alle 6 Stunden. Die GitHub-Aktion aktualisiert die Adressen zusätzlich jeden Morgen.
 - **Neue Sender suchen:** `node playlist/curate.mjs` zeigt, was neu dazugekommen ist. Mit `--force` wird die Auswahl neu geschrieben, eigene Änderungen gehen dabei verloren.
-- **App-Update:** nur mit dem Stick im selben WLAN wie der PC: `tools/stick.sh connect IP:5555`, dann `tools/stick.sh install`. Dieser Stick (Strong LEAP-UNA+) lässt adb dauerhaft auf Port 5555 zu, auch nach einem Neustart. Die IP steht unter Einstellungen > Netzwerk.
+- **App-Update aus der Ferne (automatisch):** In `gradle.properties` `omatv.versionCode` um 1 erhöhen und `omatv.versionName` anpassen, dann `tools/release.sh` ausführen, committen und pushen. Die App prüft beim Start und alle 6 Stunden `…/app/version.json`, lädt die neue Version, prüft die Prüfsumme und installiert sich ohne Rückfrage neu. Sie muss dafür ihr eigener Installer sein; das erledigt `tools/stick.sh install` (`adb install -i tv.omatv`). Android nimmt nur Updates mit deinem Signierschlüssel an.
+- **App-Update per Kabel/WLAN (Notfall):** Stick im selben WLAN wie der PC: `tools/stick.sh connect IP:5555`, dann `tools/stick.sh install`. Dieser Stick (Strong LEAP-UNA+) lässt adb dauerhaft auf Port 5555 zu, auch nach einem Neustart. Die IP steht unter Einstellungen > Netzwerk.
+- **Von Hand prüfen:** OK 5 Sekunden halten > "App-Update suchen".
 
 ## Rückgängig machen
 

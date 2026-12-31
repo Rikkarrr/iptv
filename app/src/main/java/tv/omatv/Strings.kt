@@ -33,6 +33,10 @@ object Strings {
             "info_list" to "Liste: %1\$d Sender, Stand %2\$s",
             "info_source" to "Quelle: %s",
             "builtin" to "eingebaute Liste",
+            "admin_update" to "App-Update suchen",
+            "update_none" to "App ist aktuell (Version %s)",
+            "update_installing" to "Update %s wird installiert …",
+            "update_fail" to "Update fehlgeschlagen",
         ),
         "tr" to mapOf(
             "lang_name" to "Türkçe",
@@ -57,6 +61,10 @@ object Strings {
             "info_list" to "Liste: %1\$d kanal, tarih %2\$s",
             "info_source" to "Kaynak: %s",
             "builtin" to "dahili liste",
+            "admin_update" to "Uygulama güncellemesi ara",
+            "update_none" to "Uygulama güncel (sürüm %s)",
+            "update_installing" to "Güncelleme %s yükleniyor …",
+            "update_fail" to "Güncelleme başarısız",
         ),
         "ku" to mapOf(
             "lang_name" to "Kurdî",
@@ -81,6 +89,10 @@ object Strings {
             "info_list" to "Lîste: %1\$d kanal, dîrok %2\$s",
             "info_source" to "Çavkanî: %s",
             "builtin" to "lîsteya hundirîn",
+            "admin_update" to "Li nûkirina sepanê bigere",
+            "update_none" to "Sepan nû ye (guherto %s)",
+            "update_installing" to "Nûkirina %s tê sazkirin …",
+            "update_fail" to "Nûkirin bi ser neket",
         ),
     )
 

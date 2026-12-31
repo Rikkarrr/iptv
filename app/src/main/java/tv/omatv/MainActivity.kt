@@ -35,6 +35,7 @@ class MainActivity : Activity(), PlayerController.Listener {
     private lateinit var zapper: Zapper
     private lateinit var player: PlayerController
     private lateinit var logos: LogoLoader
+    private lateinit var updater: Updater
     private val ui = Handler(Looper.getMainLooper())
     private val io = Executors.newSingleThreadExecutor()
 
@@ -79,6 +80,7 @@ class MainActivity : Activity(), PlayerController.Listener {
         prefs = Prefs(this)
         repo = ChannelRepository(this, prefs)
         logos = LogoLoader(this)
+        updater = Updater(this)
         player = PlayerController(this, this)
         zapper = Zapper(repo.load())
         Log.i(TAG, "LIST loaded n=${zapper.list.channels.size} source=${repo.source}")
@@ -413,6 +415,7 @@ class MainActivity : Activity(), PlayerController.Listener {
         }
         addAdminItem(t("admin_reload")) { refreshList(silent = false, force = true) }
         addAdminItem(t("admin_test")) { hideAdmin(); startTest() }
+        addAdminItem(t("admin_update")) { io.execute { checkUpdate(silent = false) } }
         addAdminItem(t("admin_wifi")) { openSettings(Settings.ACTION_WIFI_SETTINGS) }
         addAdminItem(t("admin_settings")) { openSettings(Settings.ACTION_SETTINGS) }
         addAdminItem(t("admin_close")) { hideAdmin() }
@@ -462,6 +465,22 @@ class MainActivity : Activity(), PlayerController.Listener {
         io.execute {
             val result = repo.refresh()
             ui.post { applyRefresh(result, silent) }
+            checkUpdate(silent = true)
+        }
+    }
+
+    /** Im Hintergrund (io) aufrufen. Nicht während des Sendertests. */
+    private fun checkUpdate(silent: Boolean) {
+        if (testQueue != null) return
+        val r = updater.checkAndInstall(repo.listUrl)
+        Log.i(TAG, "UPDATE check: $r")
+        if (silent && r !is Updater.Result.Installing) return
+        ui.post {
+            when (r) {
+                is Updater.Result.NoUpdate -> showStatus(t("update_none", BuildConfig.VERSION_NAME))
+                is Updater.Result.Installing -> showStatus(t("update_installing", r.release.versionName), 30_000)
+                is Updater.Result.Failed -> showStatus(t("update_fail") + " (${r.reason})")
+            }
         }
     }
 
@@ -564,6 +583,7 @@ class MainActivity : Activity(), PlayerController.Listener {
         if (has("admin")) showAdmin()
         if (has("list")) showList()
         if (has("close")) { hideAdmin(); hideList() }
+        if (has("update")) io.execute { checkUpdate(silent = false) }
         if (has("test")) { hideAdmin(); hideList(); startTest() }
         if (has("info")) {
             Log.i(TAG, "INFO channel=${zapper.current?.id} group=${zapper.groupId} src=${player.sourceIndex} playing=${player.isPlaying} lang=$lang n=${zapper.list.channels.size} listSource=${repo.source} url=${repo.listUrl}")
