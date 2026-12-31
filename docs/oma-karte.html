@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Oma TV – Bedienkarte</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; color: #111; }
+  .page { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8mm; }
+  .lang { border: 1.2mm solid #1E3A5F; border-radius: 6mm; padding: 6mm; }
+  h1 { margin: 0 0 5mm; font-size: 13mm; color: #1E3A5F; }
+  .row { display: flex; align-items: center; gap: 5mm; margin: 0 0 6mm; }
+  .key { flex: 0 0 22mm; height: 22mm; border-radius: 50%; background: #FFC107; display: flex;
+         align-items: center; justify-content: center; font-size: 11mm; font-weight: 700; border: 0.8mm solid #111; }
+  .key.small { font-size: 6.5mm; }
+  .key.power { background: #d33; color: #fff; }
+  .txt { font-size: 7.5mm; line-height: 1.15; }
+  .hint { font-size: 5mm; color: #444; margin-top: 2mm; }
+  @media screen { body { padding: 10mm; background: #eee; } .page { background: #fff; padding: 10mm; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <section class="lang" lang="tr">
+    <h1>Türkçe</h1>
+    <div class="row"><div class="key power">⏻</div><div class="txt">Aç / kapat</div></div>
+    <div class="row"><div class="key">▲▼</div><div class="txt">Kanal değiştir</div></div>
+    <div class="row"><div class="key small">OK</div><div class="txt">Kanal listesi</div></div>
+    <div class="row"><div class="key">↩</div><div class="txt">Listeyi kapat</div></div>
+    <div class="hint">Kanal yayın yapmıyorsa: ▲ veya ▼ basın.</div>
+  </section>
+  <section class="lang" lang="ku">
+    <h1>Kurdî</h1>
+    <div class="row"><div class="key power">⏻</div><div class="txt">Vêxe / bitemirîne</div></div>
+    <div class="row"><div class="key">▲▼</div><div class="txt">Kanalê biguherîne</div></div>
+    <div class="row"><div class="key small">OK</div><div class="txt">Lîsteya kanalan</div></div>
+    <div class="row"><div class="key">↩</div><div class="txt">Lîsteyê bigire</div></div>
+    <div class="hint">Ger kanal naweşîne: ▲ an ▼ bikirtîne.</div>
+  </section>
+  <section class="lang" lang="de">
+    <h1>Deutsch</h1>
+    <div class="row"><div class="key power">⏻</div><div class="txt">Ein / Aus</div></div>
+    <div class="row"><div class="key">▲▼</div><div class="txt">Sender wechseln</div></div>
+    <div class="row"><div class="key small">OK</div><div class="txt">Senderliste</div></div>
+    <div class="row"><div class="key">↩</div><div class="txt">Liste schließen</div></div>
+    <div class="hint">Läuft ein Sender nicht: ▲ oder ▼ drücken.</div>
+  </section>
+</div>
+</body>
+</html>

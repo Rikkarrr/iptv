@@ -1,0 +1,3714 @@
+{
+  "note": "Senderauswahl für Oma-TV. Von Hand änderbar: name, num, groups, enabled. allowHosts = erlaubte Server.",
+  "groups": [
+    {
+      "id": "tr",
+      "name": {
+        "de": "Türkisch",
+        "tr": "Türkçe",
+        "ku": "Tirkî"
+      }
+    },
+    {
+      "id": "ku",
+      "name": {
+        "de": "Kurdisch",
+        "tr": "Kürtçe",
+        "ku": "Kurdî"
+      }
+    },
+    {
+      "id": "sy",
+      "name": {
+        "de": "Syrien",
+        "tr": "Suriye",
+        "ku": "Sûriye"
+      }
+    },
+    {
+      "id": "de",
+      "name": {
+        "de": "Deutsch",
+        "tr": "Almanca",
+        "ku": "Almanî"
+      }
+    }
+  ],
+  "channels": [
+    {
+      "id": "TRT1.tr",
+      "num": 1,
+      "name": "TRT 1",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/250px-TRT_1_logo_%282021-%29.svg.png",
+      "allowHosts": [
+        "tv-trt1.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trt1.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KanalD.tr",
+      "num": 2,
+      "name": "Kanal D",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/9o1atM6.png",
+      "allowHosts": [
+        "demiroren.daioncdn.net"
+      ],
+      "types": {
+        "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3": "hls"
+      }
+    },
+    {
+      "id": "ATV.tr",
+      "num": 3,
+      "name": "ATV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/HyVUwFC.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ShowTV.tr",
+      "num": 4,
+      "name": "Show TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/1l7SCCu.png",
+      "allowHosts": [
+        "rmtftbjlne.turknet.ercdn.net"
+      ],
+      "types": {}
+    },
+    {
+      "id": "StarTV.tr",
+      "num": 5,
+      "name": "Star TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/9O3DHRB.png",
+      "allowHosts": [
+        "dogus.daioncdn.net"
+      ],
+      "types": {
+        "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5": "hls"
+      }
+    },
+    {
+      "id": "NOW.tr",
+      "num": 6,
+      "name": "NOW",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/5EYjWK7.png",
+      "allowHosts": [
+        "uycyyuuzyh.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8": "hls",
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal7.tr",
+      "num": 7,
+      "name": "Kanal 7",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/0gq9xOm.png",
+      "allowHosts": [
+        "kanal7-live.daioncdn.net"
+      ],
+      "types": {
+        "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BeyazTV.tr",
+      "num": 8,
+      "name": "Beyaz TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/uykIdML.png",
+      "allowHosts": [
+        "beyaztv-live.daioncdn.net"
+      ],
+      "types": {
+        "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "360.tr",
+      "num": 9,
+      "name": "360",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/agn47sQ.png",
+      "allowHosts": [
+        "360tv-live.lg.mncdn.com"
+      ],
+      "types": {
+        "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ShowTurk.tr",
+      "num": 10,
+      "name": "Show Turk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/fdZpGDj.png",
+      "allowHosts": [
+        "rmtftbjlne.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8": "hls"
+      }
+    },
+    {
+      "id": "EuroD.tr",
+      "num": 11,
+      "name": "Euro D",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/x9kHsXo.png",
+      "allowHosts": [
+        "live.duhnet.tv"
+      ],
+      "types": {
+        "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal7Avrupa.tr",
+      "num": 12,
+      "name": "Kanal 7 Avrupa",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/wlfyj5l.png",
+      "allowHosts": [
+        "livetv.radyotvonline.net"
+      ],
+      "types": {
+        "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTTurk.tr",
+      "num": 13,
+      "name": "TRT Turk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/250px-TRT_T%C3%BCrk_logo.svg.png",
+      "allowHosts": [
+        "tv-trtturk.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtturk.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTHaber.tr",
+      "num": 14,
+      "name": "TRT Haber",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/250px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
+      "allowHosts": [
+        "tv-trthaber.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trthaber.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AHaber.tr",
+      "num": 15,
+      "name": "A Haber",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8": "hls"
+      }
+    },
+    {
+      "id": "NTV.tr",
+      "num": 16,
+      "name": "NTV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/250px-NTV_%28Turkey%29_logo.svg.png",
+      "allowHosts": [
+        "dogus.daioncdn.net"
+      ],
+      "types": {
+        "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web": "hls"
+      }
+    },
+    {
+      "id": "HaberturkTV.tr",
+      "num": 17,
+      "name": "Haberturk TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/6Tw3rUp.png",
+      "allowHosts": [
+        "tv.ensonhaber.com"
+      ],
+      "types": {
+        "https://tv.ensonhaber.com/haberturk/haberturk.m3u8": "hls"
+      }
+    },
+    {
+      "id": "HaberGlobal.tr",
+      "num": 18,
+      "name": "Haber Global",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/fu6XeGS.png",
+      "allowHosts": [
+        "tv.ensonhaber.com"
+      ],
+      "types": {
+        "https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8": "hls"
+      }
+    },
+    {
+      "id": "HalkTV.tr",
+      "num": 19,
+      "name": "Halk TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/xM0HA30.png",
+      "allowHosts": [
+        "halktv-live.daioncdn.net"
+      ],
+      "types": {
+        "https://halktv-live.daioncdn.net/halktv/halktv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TGRTHaber.tr",
+      "num": 20,
+      "name": "TGRT Haber",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/PrxwKDw.png",
+      "allowHosts": [
+        "canli.tgrthaber.com"
+      ],
+      "types": {
+        "https://canli.tgrthaber.com/tgrt.m3u8": "hls"
+      }
+    },
+    {
+      "id": "24TV.tr",
+      "num": 21,
+      "name": "24 TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/8FO41es.png",
+      "allowHosts": [
+        "kanal24-live.lg.mncdn.com",
+        "tv.ensonhaber.com"
+      ],
+      "types": {
+        "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TV4.tr",
+      "num": 22,
+      "name": "TV 4",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/UpsQsbd.png",
+      "allowHosts": [
+        "tv4-live.lg.mncdn.com"
+      ],
+      "types": {
+        "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BloombergHT.tr",
+      "num": 23,
+      "name": "Bloomberg HT",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/bmkXfIE.png",
+      "allowHosts": [
+        "tv.ensonhaber.com",
+        "ciner.daioncdn.net"
+      ],
+      "types": {
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8": "hls",
+        "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web": "hls"
+      }
+    },
+    {
+      "id": "TRTAvaz.tr",
+      "num": 24,
+      "name": "TRT Avaz",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/250px-TRT_Avaz_logo.svg.png",
+      "allowHosts": [
+        "tv-trtavaz.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtavaz.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTCocuk.tr",
+      "num": 25,
+      "name": "TRT Cocuk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/250px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
+      "allowHosts": [
+        "tv-trtcocuk.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTDiyanetCocuk.tr",
+      "num": 26,
+      "name": "TRT Diyanet Cocuk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/8PmXz9t.png",
+      "allowHosts": [
+        "tv-trtdiyanetcocuk.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MinikaCocuk.tr",
+      "num": 27,
+      "name": "Minika Cocuk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/VCywMTv.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8": "hls",
+        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MinikaGo.tr",
+      "num": 28,
+      "name": "Minika Go",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/qIoipDq.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8": "hls",
+        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTMuzik.tr",
+      "num": 29,
+      "name": "TRT Muzik",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/JgUzRH8.png",
+      "allowHosts": [
+        "tv-trtmuzik.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KralPopTV.tr",
+      "num": 30,
+      "name": "Kral Pop TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ch365lh.png",
+      "allowHosts": [
+        "dogus.daioncdn.net"
+      ],
+      "types": {
+        "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web": "hls"
+      }
+    },
+    {
+      "id": "PowerTurkTV.tr",
+      "num": 31,
+      "name": "PowerTurk TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/9OPoXQG.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr",
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8": "hls",
+        "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Number1TV.tr",
+      "num": 32,
+      "name": "Number 1 TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/02cDIBi.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DreamTurk.tr",
+      "num": 33,
+      "name": "Dream Turk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/vJ8VaZi.png",
+      "allowHosts": [
+        "live.duhnet.tv"
+      ],
+      "types": {
+        "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DiyanetTV.tr",
+      "num": 34,
+      "name": "Diyanet TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/250px-Diyanet_TV_logo.svg.png",
+      "allowHosts": [
+        "eustr73.mediatriple.net"
+      ],
+      "types": {
+        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SemerkandTV.tr",
+      "num": 35,
+      "name": "Semerkand TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/UVGGrQd.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "LalegulTV.tr",
+      "num": 36,
+      "name": "Lalegul TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/wwCysFs.png",
+      "allowHosts": [
+        "lbl.netmedya.net"
+      ],
+      "types": {
+        "https://lbl.netmedya.net/hls/lalegultv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTSporYildiz.tr",
+      "num": 37,
+      "name": "TRT Spor Yildiz",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/250px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png",
+      "allowHosts": [
+        "trt.daioncdn.net"
+      ],
+      "types": {
+        "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor": "hls"
+      }
+    },
+    {
+      "id": "ASpor.tr",
+      "num": 38,
+      "name": "A Spor",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/ZhkZzLf.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8": "hls"
+      }
+    },
+    {
+      "id": "HTSporTV.tr",
+      "num": 39,
+      "name": "HTSpor TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.htspor.com/images/manifest/social-share-logo.png",
+      "allowHosts": [
+        "ciner.daioncdn.net"
+      ],
+      "types": {
+        "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web": "hls"
+      }
+    },
+    {
+      "id": "TJKTV.tr",
+      "num": 40,
+      "name": "TJK TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "allowHosts": [
+        "tjktv-live.tjk.org"
+      ],
+      "types": {}
+    },
+    {
+      "id": "TBMMTV.tr",
+      "num": 41,
+      "name": "TBMM TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/250px-TBMM_TV_logo.svg.png",
+      "allowHosts": [
+        "meclistv-live.ercdn.net"
+      ],
+      "types": {
+        "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "A2TV.tr",
+      "num": 42,
+      "name": "A2TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AksuTV.tr",
+      "num": 43,
+      "name": "Aksu TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/mgDCKiy.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AltasTV.tr",
+      "num": 44,
+      "name": "Altas TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/XaJ7fp6.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AnadoluNetTV.tr",
+      "num": 45,
+      "name": "Anadolu Net TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.anadolunettv.com/d/r/logo.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ATVAlanya.tr",
+      "num": 46,
+      "name": "ATV Alanya",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/bUwarR0.png",
+      "allowHosts": [
+        "cdn-alanyatv.yayin.com.tr"
+      ],
+      "types": {
+        "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BiKanal.tr",
+      "num": 47,
+      "name": "Bi Kanal",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.bikanal.com/frontend/img/logo.webp",
+      "allowHosts": [
+        "bikanal-live.ercdn.net"
+      ],
+      "types": {
+        "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8": "hls"
+      }
+    },
+    {
+      "id": "CayTV.tr",
+      "num": 48,
+      "name": "Cay TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ndupxwu.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Cine1.tr",
+      "num": 49,
+      "name": "Cine 1",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.cine1.com.tr/img/cine1loogo.png",
+      "allowHosts": [
+        "canliyayin.cine1.com.tr"
+      ],
+      "types": {
+        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Cine5TV.tr",
+      "num": 50,
+      "name": "Cine 5 TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png",
+      "allowHosts": [
+        "host.onlineradyotv.net"
+      ],
+      "types": {
+        "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ERTV.tr",
+      "num": 51,
+      "name": "ERTV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/VDGEPrD.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ETVKayseri.tr",
+      "num": 52,
+      "name": "ETV Kayseri",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "HunatTV.tr",
+      "num": 53,
+      "name": "Hunat TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/NrxHGnb.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal12.tr",
+      "num": 54,
+      "name": "Kanal 12",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/51xCkXG.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal23.tr",
+      "num": 55,
+      "name": "Kanal 23",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/3br8RCq.png",
+      "allowHosts": [
+        "cdn-kanal23.yayin.com.tr",
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8": "hls",
+        "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KayTV.tr",
+      "num": 56,
+      "name": "Kay TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/MymuDJ1.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KayiTV.tr",
+      "num": 57,
+      "name": "Kayi TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.kayitv.tv/assets/kayi-tv-logo.png",
+      "allowHosts": [
+        "mediaserver1.castpin.com"
+      ],
+      "types": {
+        "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KocaeliTV.tr",
+      "num": 58,
+      "name": "Kocaeli TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/LeTP4zq.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KonyaOlayTV.tr",
+      "num": 59,
+      "name": "Konya Olay TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MeltemTV.tr",
+      "num": 60,
+      "name": "Meltem TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/C3m6w5S.png",
+      "allowHosts": [
+        "vhxyrsly.rocketcdn.com"
+      ],
+      "types": {
+        "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MTurkTV.tr",
+      "num": 61,
+      "name": "MTurk TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/xj1gvrq.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "On4TV.tr",
+      "num": 62,
+      "name": "On4 TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/qGRa1KI.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PatiTV.tr",
+      "num": 63,
+      "name": "Pati TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png",
+      "allowHosts": [
+        "patitv.radyotelekomtv.com"
+      ],
+      "types": {
+        "https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Tivi6.tr",
+      "num": 64,
+      "name": "Tivi 6",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Mbi0jbz.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Van65TV.tr",
+      "num": 65,
+      "name": "Van 65 TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://van65tv.com/assets/images/logo/logo.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "YOLTV.de",
+      "num": 66,
+      "name": "YOL TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/rTBX6lS.png",
+      "allowHosts": [
+        "live.yoltv.com"
+      ],
+      "types": {
+        "https://live.yoltv.com/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "EdessaTV.tr",
+      "num": 67,
+      "name": "Edessa TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/rhU6j9I.png",
+      "allowHosts": [
+        "canli.edessatv.com"
+      ],
+      "types": {
+        "https://canli.edessatv.com/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PersianaTurkiye.fr",
+      "num": 68,
+      "name": "Persiana Turkiye",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": null,
+      "allowHosts": [
+        "turkhls.persiana.live"
+      ],
+      "types": {
+        "https://turkhls.persiana.live/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "APara.tr",
+      "num": 69,
+      "name": "A Para",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/GjHnq0c.png",
+      "allowHosts": [
+        "rnttwmjcin.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ASTV.tr",
+      "num": 70,
+      "name": "AS TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Ekoturk.tr",
+      "num": 71,
+      "name": "Ekoturk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65",
+      "allowHosts": [
+        "cdn.ekoturk.net"
+      ],
+      "types": {
+        "https://cdn.ekoturk.net/hls/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "FinansTurkTV.tr",
+      "num": 72,
+      "name": "Finans Turk TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.ibb.co/wBwmB1T/iY0osc7.png",
+      "allowHosts": [
+        "yayin30.haber100.com"
+      ],
+      "types": {
+        "https://yayin30.haber100.com/live/finansturk/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "FlashHaberTV.tr",
+      "num": 73,
+      "name": "Flash Haber TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": null,
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TurkHaberTV.tr",
+      "num": 74,
+      "name": "TurkHaber TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/2AcRKdL.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Number1Ask.tr",
+      "num": 75,
+      "name": "Number 1 Ask",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/slwbux7.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Number1Damar.tr",
+      "num": 76,
+      "name": "Number 1 Damar",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/rYtbAGZ.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Number1Dance.tr",
+      "num": 77,
+      "name": "Number 1 Dance",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ZM4PSyq.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PowerDance.tr",
+      "num": 78,
+      "name": "Power Dance",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/QpPteBO.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PowerLove.tr",
+      "num": 79,
+      "name": "Power Love",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/0RzUswR.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PowerTurkAkustik.tr",
+      "num": 80,
+      "name": "PowerTurk Akustik",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/driabBO.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PowerTurkSlow.tr",
+      "num": 81,
+      "name": "PowerTurk Slow",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/tQSoQXW.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PowerTurkTaptaze.tr",
+      "num": 82,
+      "name": "PowerTurk Taptaze",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/a5nW3HU.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "RadyoGunes.tr",
+      "num": 83,
+      "name": "Radyo Gunes",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",
+      "allowHosts": [
+        "hls.radyogunes.com"
+      ],
+      "types": {
+        "https://hls.radyogunes.com/live-video/visual.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AlZahraTVTurkish.tr",
+      "num": 84,
+      "name": "Al Zahra TV Turkish",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/QEHKGnG.png",
+      "allowHosts": [
+        "live.al-zahratv.com"
+      ],
+      "types": {
+        "https://live.al-zahratv.com/live/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DiyarTV.tr",
+      "num": 85,
+      "name": "Diyar TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/qWkHjRA.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DostTV.tr",
+      "num": 86,
+      "name": "Dost TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png",
+      "allowHosts": [
+        "dost.stream.emsal.im"
+      ],
+      "types": {
+        "https://dost.stream.emsal.im/tv/live.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AgroTV.tr",
+      "num": 87,
+      "name": "Agro TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ls9NLa4.png",
+      "allowHosts": [
+        "agro.fatihdemirsoy.com"
+      ],
+      "types": {
+        "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BRTV.tr",
+      "num": 88,
+      "name": "BRTV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/U3qlEAp.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "CNBCe.tr",
+      "num": 89,
+      "name": "CNBC-e",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://s.cnbce.com/dist/images/logo-nav.png",
+      "allowHosts": [
+        "hnpsechtsc.turknet.ercdn.net"
+      ],
+      "types": {
+        "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ESTV.tr",
+      "num": 90,
+      "name": "ES TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/epAEBrp.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "FBTV.tr",
+      "num": 91,
+      "name": "FB TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/qBVqtYd.png",
+      "allowHosts": [
+        "1hskrdto.rocketcdn.com"
+      ],
+      "types": {
+        "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "FortunaTV.tr",
+      "num": 92,
+      "name": "Fortuna TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ZbUSlOC.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KozaTV.tr",
+      "num": 93,
+      "name": "Koza TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/jeFTUGp.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8": "hls"
+      }
+    },
+    {
+      "id": "LuysTV.tr",
+      "num": 94,
+      "name": "Luys TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/9EruWIQ.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "OBBTV.tr",
+      "num": 95,
+      "name": "OBB TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://obbtv.com/obbtv-yeni/assets/logo.png",
+      "allowHosts": [
+        "api-tv33.yayin.com.tr"
+      ],
+      "types": {
+        "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PowerTV.tr",
+      "num": 96,
+      "name": "Power TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/XSL1gd7.png",
+      "allowHosts": [
+        "livetv.powerapp.com.tr",
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8": "hls",
+        "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SabanTV.tr",
+      "num": 97,
+      "name": "Saban TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png",
+      "allowHosts": [
+        "radyotelekomtv.com"
+      ],
+      "types": {
+        "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Sat7Turk.cy",
+      "num": 98,
+      "name": "Sat 7 Turk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/cKQIK4i.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com",
+        "svs.itworkscdn.net"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8": "hls",
+        "https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8": "hls",
+        "https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist_dvr.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TempoTV.tr",
+      "num": 99,
+      "name": "Tempo TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/tZpx32y.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TrabzonBuyuksehirBelediyesiTV.tr",
+      "num": 100,
+      "name": "Trabzon Buyuksehir Belediyesi TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "FHD",
+      "logo": "https://tbbweb.tv/img/logo.png",
+      "allowHosts": [
+        "tv191.radyotelekom.com.tr"
+      ],
+      "types": {
+        "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTEBA.tr",
+      "num": 101,
+      "name": "TRT EBA",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/250px-TRT_EBA_TV_logo.svg.png",
+      "allowHosts": [
+        "tv-e-okul01.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-e-okul01.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTGenc.tr",
+      "num": 102,
+      "name": "TRT Genc",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/fCHQYWS.png",
+      "allowHosts": [
+        "tv-trtgenc.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtgenc.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TV1.tr",
+      "num": 103,
+      "name": "TV 1",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/8CtrYVb.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TV264.tr",
+      "num": 104,
+      "name": "TV 264",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/tudXdOZ.png",
+      "allowHosts": [
+        "b01c02nl.mediatriple.net"
+      ],
+      "types": {
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TV42.tr",
+      "num": 105,
+      "name": "TV 42",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.tv42.com.tr/logo.png",
+      "allowHosts": [
+        "canliyayin.tv42.com.tr"
+      ],
+      "types": {
+        "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8": "hls"
+      }
+    },
+    {
+      "id": "UrfaNatikTV.tr",
+      "num": 106,
+      "name": "Urfa Natik TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/8KO0uxn.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "VavTV.tr",
+      "num": 107,
+      "name": "Vav TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/jw0gB8L.png",
+      "allowHosts": [
+        "playlist.fasttvcdn.com"
+      ],
+      "types": {
+        "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BenguturkTV.tr",
+      "num": 108,
+      "name": "Benguturk TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/p3ON1oX.png",
+      "allowHosts": [
+        "tv.ensonhaber.com"
+      ],
+      "types": {
+        "https://tv.ensonhaber.com/benguturk/benguturk.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DenizPostasiTV.tr",
+      "num": 109,
+      "name": "Deniz Postasi TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Mm8hdfx.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal15.tr",
+      "num": 110,
+      "name": "Kanal 15",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/wb1Cdc9.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal26.tr",
+      "num": 111,
+      "name": "Kanal 26",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Mr7XPii.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal32.tr",
+      "num": 112,
+      "name": "Kanal 32",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": null,
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kanal58.tr",
+      "num": 113,
+      "name": "Kanal 58",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Rgc66sv.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KanalFirat.tr",
+      "num": 114,
+      "name": "Kanal Firat",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/3o8Rokp.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KanalV.tr",
+      "num": 115,
+      "name": "Kanal V",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/7RNjTno.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KentTurk.tr",
+      "num": 116,
+      "name": "Kent Turk",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/FQKPjsm.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "LineTV.tr",
+      "num": 117,
+      "name": "Line TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/6GNp7f8.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MaviKaradenizTV.tr",
+      "num": 118,
+      "name": "MaviKaradeniz TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/wyWappU.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DHA.tr",
+      "num": 119,
+      "name": "DHA",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/VZhag2x.png",
+      "allowHosts": [
+        "603c568fccdf5.streamlock.net"
+      ],
+      "types": {
+        "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Haber61TV.tr",
+      "num": 120,
+      "name": "Haber61 TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/2a2XUKl.png",
+      "allowHosts": [
+        "cdn-haber61tv.yayin.com.tr",
+        "win8.yayin.com.tr"
+      ],
+      "types": {
+        "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8": "hls",
+        "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "LifeTV.tr",
+      "num": 121,
+      "name": "Life TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/lWeJxm0.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "CiftciTV.tr",
+      "num": 122,
+      "name": "Ciftci TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/CLzP4vL.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ETVManisa.tr",
+      "num": 123,
+      "name": "ETV Manisa",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.ibb.co/QKXtdkz/sOd3INg.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "IcelTV.tr",
+      "num": 124,
+      "name": "Icel TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/CGwImKv.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MercanTV.tr",
+      "num": 125,
+      "name": "Mercan TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/3CWV8bS.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SpacetoonTurkey.tr",
+      "num": 126,
+      "name": "Spacetoon Turkey",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png",
+      "allowHosts": [
+        "live-tr-next.spacetoongo.com"
+      ],
+      "types": {
+        "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SunRTV.tr",
+      "num": 127,
+      "name": "Sun RTV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/64tph9N.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TonTV.tr",
+      "num": 128,
+      "name": "Ton TV",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/f0Soeob.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TV41.tr",
+      "num": 129,
+      "name": "TV 41",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/6T472LM.png",
+      "allowHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "types": {
+        "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TV52.tr",
+      "num": 130,
+      "name": "TV 52",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/k4R5CzO.png",
+      "allowHosts": [
+        "edge.taksimbilisim.com"
+      ],
+      "types": {
+        "https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TVDen.tr",
+      "num": 131,
+      "name": "TV Den",
+      "groups": [
+        "tr"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Uhg95Ze.png",
+      "allowHosts": [
+        "canli.tvden.com.tr"
+      ],
+      "types": {
+        "http://canli.tvden.com.tr/hls/live.m3u8": "hls"
+      }
+    },
+    {
+      "id": "RudawTV.iq",
+      "num": 201,
+      "name": "Rudaw TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Zo3IWOn.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "live.rudaw.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8": "hls",
+        "https://live.rudaw.net/hls/rudaw-tv/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kurdistan24.iq",
+      "num": 202,
+      "name": "Kurdistan 24",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/9QWs2ms.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ZagrosTV.iq",
+      "num": 203,
+      "name": "Zagros TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/9Mspf32.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "5a3ed7a72ed4b.streamlock.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8": "hls",
+        "https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Kurdsat.iq",
+      "num": 204,
+      "name": "Kurdsat",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/UAbSwYA.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KurdsatNews.iq",
+      "num": 205,
+      "name": "Kurdsat News",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/F3XRwkt.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8": "hls"
+      }
+    },
+    {
+      "id": "RonahiTV.sy",
+      "num": 206,
+      "name": "Ronahi TV",
+      "groups": [
+        "ku",
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/JSvJpD8.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SterkTV.be",
+      "num": 207,
+      "name": "Sterk TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/bIheNAI.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "muzkurd.com",
+        "zindi.sterk.tv"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8": "hls",
+        "https://zindi.sterk.tv/live/sterk.m3u8": "hls"
+      }
+    },
+    {
+      "id": "RojavaTV.sy",
+      "num": 208,
+      "name": "Rojava TV",
+      "groups": [
+        "ku",
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/42noysO.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8": "hls"
+      }
+    },
+    {
+      "id": "TRTKurdi.tr",
+      "num": 209,
+      "name": "TRT Kurdi",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/250px-TRT_Kurd%C3%AE_logo.svg.png",
+      "allowHosts": [
+        "tv-trtkurdi.medya.trt.com.tr"
+      ],
+      "types": {
+        "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ZarokTV.tr",
+      "num": 210,
+      "name": "Zarok TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/o0eevnb.png",
+      "allowHosts": [
+        "zindikurmanci.zaroktv.com.tr"
+      ],
+      "types": {
+        "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.ZarokTVSorani",
+      "num": 211,
+      "name": "Zarok TV Soranî",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": "https://i.imgur.com/o0eevnb.png",
+      "allowHosts": [
+        "zindisorani.zaroktv.com.tr"
+      ],
+      "static": [
+        "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8",
+        "https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8"
+      ],
+      "types": {
+        "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8": "hls",
+        "https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "WaarTV.iq",
+      "num": 212,
+      "name": "Waar TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/rK0y02d.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "live.kwikmotion.com"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8": "hls",
+        "https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Channel8.iq",
+      "num": 213,
+      "name": "Channel8",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/250px-Channel8corp.png",
+      "allowHosts": [
+        "live.channel8.com"
+      ],
+      "types": {
+        "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MedMuzik.tr",
+      "num": 214,
+      "name": "Med Muzik",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/gtUFmCD.png",
+      "allowHosts": [
+        "54.36.110.140"
+      ],
+      "types": {
+        "http://54.36.110.140/live3/live3.m3u8": "hls"
+      }
+    },
+    {
+      "id": "CiraTV.de",
+      "num": 215,
+      "name": "Cira TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/YFnmSLW.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "cira-tv.akamaized.net"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8": "hls"
+      }
+    },
+    {
+      "id": "JinTV.nl",
+      "num": 216,
+      "name": "Jin TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/37ajg2j.png",
+      "allowHosts": [
+        "live.jintv.org"
+      ],
+      "types": {
+        "https://live.jintv.org/medialive/jintv.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KomalaTV.se",
+      "num": 217,
+      "name": "Komala TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/D6KBLB8.png",
+      "allowHosts": [
+        "komhls.wns.live"
+      ],
+      "types": {
+        "https://komhls.wns.live/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "PayamTV.iq",
+      "num": 218,
+      "name": "Payam TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/qySEibb.png",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "media2.streambrothers.com"
+      ],
+      "types": {
+        "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.Kurd7TV",
+      "num": 219,
+      "name": "Kurd7 TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/Kurd7HD/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/Kurd7HD/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.SoranEntertainment",
+      "num": 220,
+      "name": "Soran Entertainment",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.RanyaTV",
+      "num": 221,
+      "name": "Ranya TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "ranyatv.avrstream.com"
+      ],
+      "static": [
+        "https://ranyatv.avrstream.com/RanyaTV/tracks-v1a1/playlist.m3u8"
+      ],
+      "types": {
+        "https://ranyatv.avrstream.com/RanyaTV/tracks-v1a1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.SharTV",
+      "num": 222,
+      "name": "Shar TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/SHARTV/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/SHARTV/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.REDTV",
+      "num": 223,
+      "name": "RED TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/REDTV/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/REDTV/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.KidCoTV",
+      "num": 224,
+      "name": "KidCo TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/kidcohd/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/kidcohd/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.AshtiQuranTV",
+      "num": 225,
+      "name": "Ashti Quran TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/AshtiTV/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/AshtiTV/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "x.IMKQuranTV",
+      "num": 226,
+      "name": "IMK Quran TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": null,
+      "logo": null,
+      "allowHosts": [
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/IMKQURANHD/playlist.m3u8"
+      ],
+      "types": {
+        "http://avrstream.com:1935/live/IMKQURANHD/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "4Kurd.fr",
+      "num": 227,
+      "name": "4Kurd",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
+      "allowHosts": [
+        "4kuhls.persiana.live"
+      ],
+      "types": {
+        "https://4kuhls.persiana.live/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AmozhgaryTV.iq",
+      "num": 228,
+      "name": "Amozhgary TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/sseqFsO.png",
+      "allowHosts": [
+        "app-live.org"
+      ],
+      "types": {
+        "https://app-live.org/live/3268334b/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "FarmodaTV.iq",
+      "num": 229,
+      "name": "FarmodaTV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/x4KCQlH.png",
+      "allowHosts": [
+        "avr.host247.net"
+      ],
+      "types": {
+        "https://avr.host247.net/live/FarmodaTV/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AVAMedia.iq",
+      "num": 230,
+      "name": "AVA Media",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69",
+      "allowHosts": [
+        "hlspackager.akamaized.net",
+        "ava002.xyz"
+      ],
+      "types": {
+        "https://ava002.xyz/upload/images/1080.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AvarTV.iq",
+      "num": 231,
+      "name": "Avar TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/JazFBkW.jpeg",
+      "allowHosts": [
+        "avr.host247.net"
+      ],
+      "types": {
+        "https://avr.host247.net/live/AvarTv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "EmanTv.iq",
+      "num": 232,
+      "name": "EmanTv",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/QmgaPSi.png",
+      "allowHosts": [
+        "avr.host247.net",
+        "avrstream.com"
+      ],
+      "static": [
+        "http://avrstream.com:1935/live/emantv/playlist.m3u8"
+      ],
+      "types": {
+        "https://avr.host247.net/live/emantv/playlist.m3u8": "hls",
+        "http://avrstream.com:1935/live/emantv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "IlkeTV.tr",
+      "num": 233,
+      "name": "Ilke TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png",
+      "allowHosts": [
+        "stream.ilketv.com.tr"
+      ],
+      "types": {
+        "https://stream.ilketv.com.tr/hls/ilkecanli.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KurdChannel.iq",
+      "num": 234,
+      "name": "Kurd Channel",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/xPwzad9.png",
+      "allowHosts": [
+        "kurdchhls.wns.live"
+      ],
+      "types": {
+        "https://kurdchhls.wns.live/hls/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Mixkurdy.iq",
+      "num": 235,
+      "name": "Mixkurdy",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/WHeH5i7.png",
+      "allowHosts": [
+        "avr.host247.net"
+      ],
+      "types": {
+        "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SercemTV.tr",
+      "num": 236,
+      "name": "Sercem TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://sercemtv.com.tr/sercemlogo.jpg",
+      "allowHosts": [
+        "canli.sercemtv.com.tr"
+      ],
+      "types": {
+        "https://canli.sercemtv.com.tr/hls/0/stream.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AfarinTV.iq",
+      "num": 237,
+      "name": "Afarin TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/6MnXD7g.png",
+      "allowHosts": [
+        "65f16f0fdfc51.streamlock.net",
+        "afarintv.flashmediacast.com",
+        "afarintv2.flashmediacast.com"
+      ],
+      "static": [
+        "http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8",
+        "http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8"
+      ],
+      "types": {
+        "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8": "hls",
+        "http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8": "hls",
+        "http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "NRTTV.iq",
+      "num": 238,
+      "name": "NRT TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/uGKGtbW.png",
+      "allowHosts": [
+        "media.streambrothers.com"
+      ],
+      "types": {}
+    },
+    {
+      "id": "KurdistanTV.iq",
+      "num": 239,
+      "name": "Kurdistan TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/mjQptpc.png",
+      "allowHosts": [
+        "5a3ed7a72ed4b.streamlock.net"
+      ],
+      "types": {
+        "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AtrakTV.ir",
+      "num": 240,
+      "name": "Atrak TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/250px-Bojnourd_ATRAK_TV.svg.png",
+      "allowHosts": [
+        "ncdn.telewebion.ir"
+      ],
+      "types": {
+        "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "WestAzerbaijanTV.ir",
+      "num": 241,
+      "name": "West Azerbaijan TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/250px-Urmia_TV.svg.png",
+      "allowHosts": [
+        "ncdn.telewebion.ir"
+      ],
+      "types": {
+        "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ZoomNews.us",
+      "num": 242,
+      "name": "Zoom News",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg",
+      "allowHosts": [
+        "live.zoomnews.info"
+      ],
+      "types": {}
+    },
+    {
+      "id": "AfarinBaxcha.iq",
+      "num": 243,
+      "name": "Afarin Baxcha",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://afarin.tv/images/baxcha.png",
+      "allowHosts": [
+        "5dcabf026b188.streamlock.net"
+      ],
+      "types": {}
+    },
+    {
+      "id": "AlIraqiaKurdish.iq",
+      "num": 244,
+      "name": "Al Iraqia Kurdish",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png",
+      "allowHosts": [
+        "imn-live.esite-lab.com"
+      ],
+      "types": {
+        "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AryenTV.se",
+      "num": 245,
+      "name": "Aryen TV",
+      "groups": [
+        "ku"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/hIhzT7t.png",
+      "allowHosts": [
+        "aryen.tv"
+      ],
+      "types": {}
+    },
+    {
+      "id": "SyriaTV.sy",
+      "num": 301,
+      "name": "Syria TV",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/FjuVuXF.jpeg",
+      "allowHosts": [
+        "live.kwikmotion.com",
+        "qmcconnect.qa",
+        "stream.ads.ottera.tv",
+        "svs.itworkscdn.net"
+      ],
+      "types": {
+        "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8": "hls",
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017": "hls",
+        "https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AlSouriyaTV.sy",
+      "num": 302,
+      "name": "Al-Souriya TV",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/8FILgXT.jpeg",
+      "allowHosts": [
+        "shd-gcp-live.edgenextcdn.net"
+      ],
+      "types": {
+        "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "HalabTodayTV.sy",
+      "num": 303,
+      "name": "Halab Today TV",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",
+      "allowHosts": [
+        "halabtoday-live.lg.mncdn.com",
+        "mn-nl.mncdn.com"
+      ],
+      "types": {
+        "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8": "hls",
+        "https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Althania.sy",
+      "num": 304,
+      "name": "Althania",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+      "allowHosts": [
+        "live.kwikmotion.com",
+        "qmcconnect.qa"
+      ],
+      "types": {
+        "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Prime.sy",
+      "num": 305,
+      "name": "Prime",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+      "allowHosts": [
+        "cdn.bestream.io"
+      ],
+      "types": {
+        "https://cdn.bestream.io/prime/prime.m3u8": "hls"
+      }
+    },
+    {
+      "id": "WelatTV.sy",
+      "num": 306,
+      "name": "Welat TV",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4",
+      "allowHosts": [
+        "stream.badinan.xyz"
+      ],
+      "types": {
+        "https://stream.badinan.xyz/welat/tv/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "QudsunaTV.ps",
+      "num": 307,
+      "name": "Qudsuna TV",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/rzRs0ed.png",
+      "allowHosts": [
+        "qudsunatv-live.cdnnew.com"
+      ],
+      "types": {
+        "https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8": "hls"
+      }
+    },
+    {
+      "id": "AlalamNewsChannelSyria.sy",
+      "num": 308,
+      "name": "Alalam News Channel Syria",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/WQKYPKD.png",
+      "allowHosts": [
+        "live2.alalam.ir"
+      ],
+      "types": {
+        "http://live2.alalam.ir/alalam.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ImamHusseinTV2Arabic.iq",
+      "num": 309,
+      "name": "Imam Hussein TV2 Arabic",
+      "groups": [
+        "sy"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "allowHosts": [
+        "ar.imamhossaintv.com",
+        "live.imamhossaintv.com"
+      ],
+      "types": {
+        "http://ar.imamhossaintv.com/live/ih2.m3u8": "hls",
+        "https://live.imamhossaintv.com/live/ih2.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DasErste.de",
+      "num": 401,
+      "name": "Das Erste",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/250px-ARD_Dachmarke_2014.svg.png",
+      "allowHosts": [
+        "daserste-live.ard-mcdn.de"
+      ],
+      "types": {
+        "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8": "hls",
+        "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ZDF.de",
+      "num": 402,
+      "name": "ZDF",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/rtLb6m9.png",
+      "allowHosts": [
+        "zdf-hls-15.akamaized.net"
+      ],
+      "types": {
+        "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "3sat.de",
+      "num": 403,
+      "name": "3sat",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/250px-3sat_2019.svg.png",
+      "allowHosts": [
+        "zdf-hls-18.akamaized.net"
+      ],
+      "types": {
+        "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "arte.de",
+      "num": 404,
+      "name": "arte",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "allowHosts": [
+        "artesimulcast.akamaized.net"
+      ],
+      "types": {
+        "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "phoenix.de",
+      "num": 405,
+      "name": "phoenix",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "HD",
+      "logo": "https://i.imgur.com/T1532t9.png",
+      "allowHosts": [
+        "zdf-hls-19.akamaized.net"
+      ],
+      "types": {
+        "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "tagesschau24.de",
+      "num": 406,
+      "name": "tagesschau24",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/LH0Gctv.png",
+      "allowHosts": [
+        "tagesschau.akamaized.net"
+      ],
+      "types": {
+        "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ZDFneo.de",
+      "num": 407,
+      "name": "ZDFneo",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/1JIIGgL.png",
+      "allowHosts": [
+        "zdf-hls-16.akamaized.net"
+      ],
+      "types": {
+        "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ZDFinfo.de",
+      "num": 408,
+      "name": "ZDFinfo",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/vtq1IWp.png",
+      "allowHosts": [
+        "zdf-hls-17.akamaized.net"
+      ],
+      "types": {
+        "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "KiKA.de",
+      "num": 409,
+      "name": "KiKA",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/vZdNp5S.png",
+      "allowHosts": [
+        "kikahls.akamaized.net",
+        "kikageohls.akamaized.net",
+        "kika-live.ard-mcdn.de"
+      ],
+      "types": {
+        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8": "hls",
+        "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8": "hls",
+        "https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8": "hls"
+      }
+    },
+    {
+      "id": "ARDalpha.de",
+      "num": 410,
+      "name": "ARD-alpha",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/250px-ARD_alpha.svg.png",
+      "allowHosts": [
+        "mcdn.br.de",
+        "brlive-lh.akamaihd.net"
+      ],
+      "types": {
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8": "hls",
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8": "hls"
+      }
+    },
+    {
+      "id": "WDRFernsehen.de",
+      "num": 411,
+      "name": "WDR Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "Koln",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/250px-WDR_Fernsehen_Logo_2018.svg.png",
+      "allowHosts": [
+        "wdr-live.ard-mcdn.de",
+        "wdrlokalzeit.akamaized.net"
+      ],
+      "types": {
+        "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8": "hls",
+        "https://wdrlokalzeit.akamaized.net/hls/live/2018019-b/wdrlz_aachen/master.m3u8": "hls",
+        "https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "NDRFernsehen.de",
+      "num": 412,
+      "name": "NDR Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "Hamburg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/250px-Logo_NDR_Fernsehen_2017.svg.png",
+      "allowHosts": [
+        "mcdn.ndr.de"
+      ],
+      "types": {
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8": "hls",
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8": "hls",
+        "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BRFernsehen.de",
+      "num": 413,
+      "name": "BR Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "Nord",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/250px-Logo_Bayerischer_Rundfunk_2024.svg.png",
+      "allowHosts": [
+        "mcdn.br.de"
+      ],
+      "types": {
+        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8": "hls",
+        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8": "hls",
+        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8": "hls",
+        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8": "hls"
+      }
+    },
+    {
+      "id": "hrfernsehen.de",
+      "num": 414,
+      "name": "hr-fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/250px-HR-Fernsehen_Logo_2023.svg.png",
+      "allowHosts": [
+        "hrhls.akamaized.net",
+        "hr-live.ard-mcdn.de"
+      ],
+      "types": {
+        "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8": "hls",
+        "https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8": "hls"
+      }
+    },
+    {
+      "id": "MDRFernsehen.de",
+      "num": 415,
+      "name": "MDR Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "Sachsen",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/250px-MDR_Logo_2017.svg.png",
+      "allowHosts": [
+        "mdrtvsnhls.akamaized.net",
+        "mdr-live.ard-mcdn.de",
+        "mdrtvsahls.akamaized.net",
+        "mdrtvthhls.akamaized.net"
+      ],
+      "types": {
+        "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8": "hls",
+        "https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8": "hls",
+        "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8": "hls",
+        "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/index.m3u8": "hls"
+      }
+    },
+    {
+      "id": "rbbFernsehen.de",
+      "num": 416,
+      "name": "rbb Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/250px-Rbb_Fernsehen_Logo_2017.08.svg.png",
+      "allowHosts": [
+        "rbb-hls-berlin.akamaized.net",
+        "rbb-hls-brandenburg.akamaized.net",
+        "rbb-live.ard-mcdn.de"
+      ],
+      "types": {
+        "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8": "hls",
+        "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8": "hls",
+        "https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master540p1600.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SWRFernsehenBadenWurttemberg.de",
+      "num": 417,
+      "name": "SWR Fernsehen Baden-Wurttemberg",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/250px-SWR_Logo_2023.svg.png",
+      "allowHosts": [
+        "swrbwd-hls.akamaized.net"
+      ],
+      "types": {
+        "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SWRFernsehenRheinlandPfalz.de",
+      "num": 418,
+      "name": "SWR Fernsehen Rheinland-Pfalz",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/250px-SWR_Logo_2023.svg.png",
+      "allowHosts": [
+        "swrrpd-hls.akamaized.net",
+        "mcdn.swr.de"
+      ],
+      "types": {
+        "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8": "hls",
+        "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8": "hls"
+      }
+    },
+    {
+      "id": "SRFernsehen.de",
+      "num": 419,
+      "name": "SR Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/250px-SR_Fernsehen_Logo_2023.svg.png",
+      "allowHosts": [
+        "srfs.akamaized.net",
+        "sr-live.ard-mcdn.de"
+      ],
+      "types": {
+        "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8": "hls",
+        "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8": "hls"
+      }
+    },
+    {
+      "id": "RadioBremenFernsehen.de",
+      "num": 420,
+      "name": "Radio Bremen Fernsehen",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/wsTOcuX.png",
+      "allowHosts": [
+        "rbhlslive.akamaized.net"
+      ],
+      "types": {
+        "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8": "hls",
+        "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8": "hls"
+      }
+    },
+    {
+      "id": "WeltderWunderTV.de",
+      "num": 421,
+      "name": "Welt der Wunder TV",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/DLXssJe.png",
+      "allowHosts": [
+        "wdw.iptv-playoutcenter.de"
+      ],
+      "types": {
+        "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "BibelTV.de",
+      "num": 422,
+      "name": "Bibel TV",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/RLwmrk3.png",
+      "allowHosts": [
+        "bibint01.iptv-playoutcenter.de"
+      ],
+      "types": {
+        "https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "VolksmusikTV.de",
+      "num": 423,
+      "name": "Volksmusik TV",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/EsWuCJ3.png",
+      "allowHosts": [
+        "vmtv.iptv-playoutcenter.de"
+      ],
+      "types": {
+        "https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8": "hls"
+      }
+    },
+    {
+      "id": "DeluxeMusic.de",
+      "num": 424,
+      "name": "Deluxe Music",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/HimuPPb.png",
+      "allowHosts": [
+        "sdn-global-live-streaming-packager-cache.3qsdn.com"
+      ],
+      "types": {
+        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8": "hls"
+      }
+    },
+    {
+      "id": "Parlamentsfernsehen1.de",
+      "num": 425,
+      "name": "Parlamentsfernsehen 1",
+      "groups": [
+        "de"
+      ],
+      "enabled": true,
+      "feed": "SD",
+      "logo": "https://i.imgur.com/mksEgwx.png",
+      "allowHosts": [
+        "cldf-hlsgw.r53.cdn.tv1.eu",
+        "bttv-live-z.r53.cdn.tv1.eu"
+      ],
+      "types": {
+        "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8": "hls",
+        "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8": "hls"
+      }
+    }
+  ]
+}
