@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Oma TV</string>
+    <string name="home_service_label">Oma TV Home-Taste</string>
+    <string name="home_service_desc">Home-Taste führt zu Oma TV. Dreimal schnell Home öffnet den Google-TV-Startbildschirm.</string>
 </resources>

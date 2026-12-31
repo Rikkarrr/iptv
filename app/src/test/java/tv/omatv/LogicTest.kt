@@ -111,6 +111,16 @@ class LogicTest {
         assertTrue(!Updater.isNewer(2, 2))
     }
 
+    @Test fun dreimalHomeInnerhalbDesZeitfensters() {
+        val p = HomePresses(2_000, 3)
+        // 3x schnell: beim dritten Druck true, danach beginnt das Zählen neu
+        assertTrue(!p.add(0)); assertTrue(!p.add(500)); assertTrue(p.add(900))
+        // zu langsam: alte Drücke fallen aus dem 2-Sekunden-Fenster
+        assertTrue(!p.add(10_000)); assertTrue(!p.add(11_000)); assertTrue(!p.add(13_500))
+        // 13_500, 14_000, 15_000 liegen innerhalb von 2 s
+        assertTrue(!p.add(14_000)); assertTrue(p.add(15_000))
+    }
+
     @Test fun echteSenderlisteIstLesbar() {
         val f = File("../site/channels.json")
         assertTrue("site/channels.json fehlt", f.exists())

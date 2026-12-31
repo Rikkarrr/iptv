@@ -3,8 +3,8 @@
 #   tools/stick.sh pair IP:PORT CODE     einmalig koppeln (Kabelloses Debugging > Mit Code koppeln)
 #   tools/stick.sh connect IP:PORT       verbinden (Port unter "Kabelloses Debugging" oben)
 #   tools/stick.sh install               App installieren/aktualisieren + Autostart erlauben
-#   tools/stick.sh home-on               Oma TV als Startbildschirm, Google-TV-Startbildschirm aus
-#   tools/stick.sh home-off              Google-TV-Startbildschirm wieder an (rückgängig)
+#   tools/stick.sh home-on               Home-Taste: 1x Oma TV, 3x Google-Startbildschirm
+#   tools/stick.sh home-off              Home-Taste wieder normal (Google-Startbildschirm)
 #   tools/stick.sh wifi "NAME" "PASSWORT" WLAN vorab speichern (z. B. Omas WLAN)
 #   tools/stick.sh cmd --es channel TRT1.tr   Befehl an die App (siehe Receivers.kt)
 #   tools/stick.sh status                Gerät, App-Version, Startbildschirm, Speicher
@@ -13,8 +13,8 @@ cd "$(dirname "$0")/.."
 PKG=tv.omatv
 APK=app/build/outputs/apk/release/app-release.apk
 GTV_LAUNCHER=com.google.android.apps.tv.launcherx
-# Ohne Google-Startbildschirm legt sich sonst der Einrichtungsassistent unsichtbar
-# über alles und fängt die Fernbedienung ab. Deshalb beide abschalten.
+# Nicht abschalten: ohne Google-Startbildschirm legt sich der Einrichtungsassistent
+# unsichtbar über alles und fängt die Fernbedienung ab.
 GTV_SETUP=com.google.android.tungsten.setupwraith
 
 adb_() { adb "$@"; }
@@ -30,16 +30,20 @@ case "${1:-}" in
     echo "Installiert. Autostart nach dem Hochfahren erlaubt."
     ;;
   home-on)
-    adb_ shell pm disable-user --user 0 "$GTV_LAUNCHER"
-    adb_ shell pm disable-user --user 0 "$GTV_SETUP"
-    adb_ shell cmd package set-home-activity "$PKG/.MainActivity" || true
-    adb_ shell input keyevent KEYCODE_HOME
-    adb_ shell cmd package resolve-activity --brief -c android.intent.category.HOME -a android.intent.action.MAIN | tail -1
-    echo "Oma TV ist Startbildschirm. Rückgängig: tools/stick.sh home-off"
+    # Google-Startbildschirm bleibt an (sonst legt sich der Einrichtungsassistent unsichtbar
+    # über alles). Der Home-Dienst von Oma TV übernimmt die Home-Taste:
+    # 1x Home = Oma TV, 3x Home schnell = Google-Startbildschirm.
+    adb_ shell pm enable "$GTV_SETUP" >/dev/null
+    adb_ shell pm enable "$GTV_LAUNCHER" >/dev/null
+    adb_ shell settings put secure enabled_accessibility_services "$PKG/$PKG.HomeKeyService"
+    adb_ shell settings put secure accessibility_enabled 1
+    adb_ shell appops set "$PKG" SYSTEM_ALERT_WINDOW allow
+    echo "Home-Taste: 1x Oma TV, 3x Google-Startbildschirm. Rückgängig: tools/stick.sh home-off"
     ;;
   home-off)
-    adb_ shell pm enable "$GTV_SETUP"
-    adb_ shell pm enable "$GTV_LAUNCHER"
+    adb_ shell settings put secure enabled_accessibility_services '""'
+    adb_ shell pm enable "$GTV_SETUP" >/dev/null
+    adb_ shell pm enable "$GTV_LAUNCHER" >/dev/null
     adb_ shell input keyevent KEYCODE_HOME
     ;;
   wifi)

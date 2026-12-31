@@ -17,7 +17,7 @@ tools/stick.sh pair 192.168.2.50:41234 123456   # Werte vom Bildschirm "Mit Code
 tools/stick.sh connect 192.168.2.50:39555       # IP:Port oben unter "Kabelloses Debugging"
 ./gradlew.bat assembleRelease
 tools/stick.sh install
-tools/stick.sh home-on                          # Oma TV wird Startbildschirm (Google-Startbildschirm und Einrichtungsassistent aus)
+tools/stick.sh home-on                          # Home-Taste: 1x Oma TV, 3x Google-Startbildschirm
 tools/stick.sh wifi "Omas WLAN" "Passwort"      # optional: Omas WLAN vorab speichern
 tools/stick.sh status
 ```
@@ -37,6 +37,7 @@ Kommt beim Installieren eine Rückfrage von **Play Protect** auf den Bildschirm:
 | Taste | Wirkung |
 |---|---|
 | Einschalten / Home | letzter Sender läuft |
+| **3× Home schnell** | Google-TV-Startbildschirm (für dich als Helfer). Zurück zu Oma TV: Oma TV in der App-Leiste öffnen, Fernseher ausschalten oder nochmal 3× Home |
 | Hoch / Runter, Kanal +/- | nächster / voriger Sender |
 | OK | Senderliste (links Gruppen, rechts Sender) |
 | Links / Rechts | Senderliste |
@@ -55,9 +56,9 @@ Kommt beim Installieren eine Rückfrage von **Play Protect** auf den Bildschirm:
 
 ## Rückgängig machen
 
-- Google-TV-Startbildschirm zurück: `tools/stick.sh home-off` (schaltet Startbildschirm und Einrichtungsassistent wieder ein)
-- Nicht nur den Google-Startbildschirm abschalten: Sonst legt sich der Einrichtungsassistent unsichtbar über Oma TV, und die Fernbedienung reagiert nicht mehr.
-- Ohne PC: OK 5 Sekunden halten > Android-Einstellungen > Apps > Oma TV > Deinstallieren. Danach erscheint der Google-TV-Startbildschirm erst wieder nach `home-off` oder einem Zurücksetzen auf Werkseinstellungen.
+- Home-Taste wieder normal: `tools/stick.sh home-off` (schaltet den Home-Dienst von Oma TV ab).
+- Den Google-Startbildschirm **nicht** abschalten: Sonst legt sich der Einrichtungsassistent unsichtbar über Oma TV, und die Fernbedienung reagiert nicht mehr. Deshalb übernimmt ein Bedienungshilfe-Dienst von Oma TV die Home-Taste.
+- Ohne PC: 3× Home > Google-TV-Startbildschirm, oder OK 5 Sekunden halten > Android-Einstellungen > Apps > Oma TV > Deinstallieren. Danach ist Google TV wieder ganz normal.
 
 ## Wichtig
 

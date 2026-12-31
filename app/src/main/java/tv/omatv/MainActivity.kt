@@ -112,6 +112,7 @@ class MainActivity : Activity(), PlayerController.Listener {
     override fun onStart() {
         super.onStart()
         started = true
+        HomeKeyService.helperMode = false // wer Oma TV öffnet, ist wieder im Oma-Modus
         player.attach(playerView)
         playCurrent()
         showBanner()
