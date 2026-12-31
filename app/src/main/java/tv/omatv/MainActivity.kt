@@ -87,7 +87,15 @@ class MainActivity : Activity(), PlayerController.Listener {
         restoreLastChannel()
 
         adapter = ChannelAdapter(logos) { ch -> pickFromList(ch) }
-        channelList.layoutManager = LinearLayoutManager(this)
+        // Am Anfang/Ende der Senderliste bleibt der Fokus stehen, statt aus der Liste zu springen
+        channelList.layoutManager = object : LinearLayoutManager(this) {
+            override fun onInterceptFocusSearch(focused: View, direction: Int): View? {
+                val pos = getPosition(focused)
+                if (direction == View.FOCUS_DOWN && pos >= itemCount - 1) return focused
+                if (direction == View.FOCUS_UP && pos <= 0) return focused
+                return super.onInterceptFocusSearch(focused, direction)
+            }
+        }
         channelList.adapter = adapter
         channelList.itemAnimator = null
 
@@ -362,11 +370,15 @@ class MainActivity : Activity(), PlayerController.Listener {
                     setCompoundDrawablesRelativeWithIntrinsicBounds(it, 0, 0, 0)
                     compoundDrawablePadding = dp(16)
                 }
+                id = View.generateViewId()
                 setOnFocusChangeListener { _, has -> if (has && !openingList) showGroup(g.id, focusCurrent = false) }
                 setOnClickListener { channelList.requestFocus() }
             }
             groupColumn.addView(b, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(84)).apply { bottomMargin = dp(8) })
         }
+        // Erste/letzte Gruppe: Fokus bleibt stehen
+        groupColumn.getChildAt(0)?.let { it.nextFocusUpId = it.id }
+        groupColumn.getChildAt(groupColumn.childCount - 1)?.let { it.nextFocusDownId = it.id }
     }
 
     private fun flagFor(groupId: String): Int? = when (groupId) {
@@ -380,7 +392,14 @@ class MainActivity : Activity(), PlayerController.Listener {
     private fun showGroup(groupId: String, focusCurrent: Boolean) {
         if (shownGroup != groupId || focusCurrent) {
             shownGroup = groupId
-            adapter.submit(zapper.list.inGroup(groupId), zapper.current?.id)
+            val items = zapper.list.inGroup(groupId)
+            val currentId = zapper.current?.id
+            // Nie mitten im Scrollen/Layout der Liste neu füllen (sonst Absturz)
+            if (channelList.isComputingLayout || channelList.scrollState != RecyclerView.SCROLL_STATE_IDLE) {
+                channelList.post { if (shownGroup == groupId) adapter.submit(items, currentId) }
+            } else {
+                adapter.submit(items, currentId)
+            }
         }
         for (i in 0 until groupColumn.childCount) {
             val v = groupColumn.getChildAt(i)
