@@ -37,6 +37,7 @@ export const PRIORITY = {
     'HTSporTV.tr', 'TJKTV.tr', 'TBMMTV.tr',
   ],
   ku: [
+    'MedyaHaber.tr', // Omas Wunsch: ganz vorne
     'RudawTV.iq', 'Kurdistan24.iq', 'ZagrosTV.iq', 'Kurdsat.iq', 'KurdsatNews.iq', 'RonahiTV.sy', 'SterkTV.be',
     'RojavaTV.sy', 'TRTKurdi.tr', 'ZarokTV.tr', 'x.ZarokTVSorani', 'WaarTV.iq', 'Channel8.iq', 'NRTTV.iq',
     'KurdistanTV.iq', 'MedMuzik.tr', 'CiraTV.de', 'JinTV.nl', 'KomalaTV.se', 'PayamTV.iq', 'WelatTV.sy',
@@ -130,6 +131,8 @@ export const EXTRA_STREAMS = [
     urls: ['https://s1.ettehadlive.com/live/79/playlist.m3u8', 'https://spedanet.store/upload/images/spedahd.m3u8'] },
   { id: 'KNNChannel.iq', group: 'ku', urls: ['https://silicon.kurdlive.xyz/live/knnHD/playlist.m3u8'] },
   { id: 'NRTTV.iq', urls: ['https://live20.bozztv.com/giatv/giatv-nrt/nrt/chunks.m3u8'] },
+  // Omas Wunsch (31.12.2026). Offizielle Seite zeigt YouTube; derselbe Verteiler wie Stêrk/Ronahi.
+  { id: 'MedyaHaber.tr', group: 'ku', urls: ['https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8'] },
 ];
 
 // Sprachen, die in die türkische Gruppe dürfen (iptv-org-Sprachcodes)
