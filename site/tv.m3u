@@ -357,7 +357,7 @@ https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="NRTTV.iq" tvg-chno="247" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="Kurdisch",NRT TV
 https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
 #EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-chno="248" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Kurdisch",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SpedaTV.iq" tvg-chno="249" tvg-logo="https://i.imgur.com/va3TVSd.jpg" group-title="Kurdisch",Speda TV
 https://s1.ettehadlive.com/live/79/playlist.m3u8
 #EXTINF:-1 tvg-id="KNNChannel.iq" tvg-chno="250" group-title="Kurdisch",KNN Channel
