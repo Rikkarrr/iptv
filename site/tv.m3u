@@ -412,7 +412,7 @@ https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-chno="409" tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="Deutsch",KiKA
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-chno="410" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/250px-ARD_alpha.svg.png" group-title="Deutsch",ARD-alpha
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-chno="411" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/250px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Deutsch",WDR Fernsehen
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-chno="412" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/250px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Deutsch",NDR Fernsehen
